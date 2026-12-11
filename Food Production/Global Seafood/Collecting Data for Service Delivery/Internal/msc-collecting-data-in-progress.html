@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seafood (MSC) – Collecting Data In Progress · Harmony System</title>
+<link rel="stylesheet" href="harmony.css">
+</head>
+<body data-nav="Projects" data-standard="Marine Stewardship Council (MSC) v2.01" data-home="msc-sales-dashboard.html">
+
+<main>
+  <section class="card path-card">
+    <h2 class="page-title">Project Dashboard</h2>
+    <ol class="path" aria-label="Project stage">
+      <li class="current" aria-current="step">Collecting Data for Delivery</li>
+      <li>App Review</li>
+      <li>Project Delivery</li>
+      <li>Decision &amp; Listing</li>
+      <li>Completed</li>
+    </ol>
+  </section>
+
+  <div class="columns">
+    <section class="card panel">
+      <div class="tabs" role="tablist" data-tabs>
+        <button role="tab" aria-selected="true" aria-controls="t-data">Data from Client</button>
+        <button role="tab" aria-selected="false" aria-controls="t-quotes">Quotes &amp; Deliverables</button>
+        <button role="tab" aria-selected="false" aria-controls="t-acct">Accounting</button>
+        <button role="tab" aria-selected="false" aria-controls="t-hist">History</button>
+      </div>
+
+      <div id="t-data" class="tab-panel" role="tabpanel">
+        <div class="section">
+          <button class="section-head" aria-expanded="true" aria-controls="sec-status">
+            Status of Client Data Collection <span class="chev"></span>
+          </button>
+          <div id="sec-status" class="section-body">
+            <p>When the client signed the quote in the portal, Harmony prompted them to fill out the online data request form.</p>
+
+            <table class="grid">
+              <thead><tr><th>Data Request Category</th><th style="width:88px">Status</th></tr></thead>
+              <tbody><tr><td style="height:46px">Product &amp; Facility Information</td><td class="status-progress">In Progress</td></tr></tbody>
+            </table>
+            <div class="meta">Last Reminder Sent 25-Feb-2026 3:31PM ET</div>
+            <div class="btn-row">
+              <button class="pill" type="button" data-toast="Data request re-sent to client">Resend Client Data Request</button>
+              <a class="pill" href="msc-collecting-data-complete.html">Open Data Entry Form</a>
+            </div>
+
+            <div class="subhead">Automated Reminders are sent to the client every:</div>
+            <table class="grid">
+              <thead>
+                <tr>
+                  <th style="width:150px">Notification Channel</th>
+                  <th>Automated Reminder Schedule <button class="pencil" type="button" aria-label="Edit schedule" data-toast="Schedule editor would open here">&#9998;</button></th>
+                  <th style="width:56px">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td rowspan="3" class="channel">Email &amp; Message in Client Portal</td><td>5 Days from Initial Notice</td><td class="status-sent">Sent</td></tr>
+                <tr><td>8 Days from Initial Notice</td><td>Unsent</td></tr>
+                <tr><td>11 Days from Initial Notice</td><td>Unsent</td></tr>
+              </tbody>
+            </table>
+            <div class="meta">Last Manual Reminder Sent 25-Feb-2026 3:31PM ET</div>
+            <div class="btn-row">
+              <button class="pill" type="button" data-toast="Manual reminder sent">Send Manual Reminder</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="t-quotes" class="tab-panel" role="tabpanel" hidden>
+        <p><a href="msc-signed-quote-pdf.html">Signed Quote PDF</a></p>
+      </div>
+      <div id="t-acct" class="tab-panel" role="tabpanel" hidden><div class="empty">Accounting — not designed in this prototype.</div></div>
+      <div id="t-hist" class="tab-panel" role="tabpanel" hidden><div class="empty">History — not designed in this prototype.</div></div>
+    </section>
+
+    <section class="card panel">
+      <div class="tabs" role="tablist" data-tabs>
+        <button role="tab" aria-selected="true" aria-controls="r-tasks">Tasks</button>
+        <button role="tab" aria-selected="false" aria-controls="r-status">Project Status</button>
+        <button role="tab" aria-selected="false" aria-controls="r-tat">Turnaround Times</button>
+        <button role="tab" aria-selected="false" aria-controls="r-notes">Notes</button>
+        <button role="tab" aria-selected="false" aria-controls="r-activity">Activity</button>
+        <button role="tab" aria-selected="false" aria-controls="r-chatter">Chatter</button>
+      </div>
+      <div id="r-tasks" class="tab-panel" role="tabpanel">
+        <div class="task-card">
+          <h3><span class="task-icon">!</span>Assigned to Me</h3>
+          <table>
+            <thead><tr><th>Task</th><th>Assigned</th><th>Due</th><th>Status</th></tr></thead>
+            <tbody><tr><td><a href="#">App Review</a></td><td><a class="dotted" href="#">&#128100; Me</a></td><td>19-Apr-2026</td><td class="muted">Waiting</td></tr></tbody>
+          </table>
+        </div>
+        <a class="view-all" href="#">View All &rarr;</a>
+        <div class="task-card">
+          <h3><span class="task-icon">!</span>Assigned to Others</h3>
+          <table>
+            <thead><tr><th>Task</th><th>Assigned</th><th>Due</th><th>Status</th></tr></thead>
+            <tbody><tr><td colspan="4" class="none">There are no tasks available.</td></tr></tbody>
+          </table>
+        </div>
+        <a class="view-all" href="#">View All &rarr;</a>
+      </div>
+      <div id="r-status" class="tab-panel" role="tabpanel" hidden><div class="empty">Project Status — not designed in this prototype.</div></div>
+      <div id="r-tat" class="tab-panel" role="tabpanel" hidden><div class="empty">Turnaround Times — not designed in this prototype.</div></div>
+      <div id="r-notes" class="tab-panel" role="tabpanel" hidden><div class="empty">Notes — not designed in this prototype.</div></div>
+      <div id="r-activity" class="tab-panel" role="tabpanel" hidden><div class="empty">Activity — not designed in this prototype.</div></div>
+      <div id="r-chatter" class="tab-panel" role="tabpanel" hidden><div class="empty">Chatter — not designed in this prototype.</div></div>
+    </section>
+  </div>
+</main>
+
+<script src="harmony.js"></script>
+</body>
+</html>

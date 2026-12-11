@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(**/*.html)",
+      "Edit(**/*.css)",
+      "Edit(**/*.js)"
+    ]
+  }
+}

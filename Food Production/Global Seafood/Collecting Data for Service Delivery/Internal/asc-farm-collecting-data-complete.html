@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seafood (ASC FARM) – Collecting Data Complete · Harmony System</title>
+<link rel="stylesheet" href="harmony.css">
+</head>
+<body data-nav="Projects" data-standard="Aquaculture Stewardship Council (ASC) FARM v2.01" data-entity-label="Account Name:" data-home="asc-farm-sales-dashboard.html">
+
+<main>
+  <section class="card path-card">
+    <h2 class="page-title">Project Dashboard</h2>
+    <ol class="path" aria-label="Project stage">
+      <li class="done">Collecting Data for Delivery</li>
+      <li class="current-outline" aria-current="step"><span>App Review</span></li>
+      <li>Project Delivery</li>
+      <li>Decision &amp; Listing</li>
+      <li>Completed</li>
+    </ol>
+  </section>
+
+  <div class="columns">
+    <section class="card panel">
+      <div class="tabs" role="tablist" data-tabs>
+        <button role="tab" aria-selected="true" aria-controls="t-data">Data from Client</button>
+        <button role="tab" aria-selected="false" aria-controls="t-quotes">Quotes &amp; Deliverables</button>
+        <button role="tab" aria-selected="false" aria-controls="t-acct">Accounting</button>
+      </div>
+
+      <div id="t-data" class="tab-panel" role="tabpanel">
+        <!-- Facilities -->
+        <div class="section">
+          <button class="section-head" aria-expanded="true" aria-controls="sec-fac">Facilities (3) <span class="chev"></span></button>
+          <div id="sec-fac" class="section-body">
+            <div class="table-scroll">
+              <table class="grid">
+                <thead>
+                  <tr><th>Facility ID</th><th>Facility Name</th><th>Facility Location</th><th>Facility Type</th><th>Country of Origin</th><th>Species/Stock</th><th>Units of Assessment</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><a class="dotted" href="#">FN20261-1</a></td><td>National Fishermen's Producers Organization</td><td>Republikas laukums 2, Rīga, LV-1010, Latvia</td><td>Fishery</td><td>Latvia</td><td>Sprat (Sprattus sprattus) - Baltic Sea (ICES SD22-32)</td><td>1</td></tr>
+                  <tr><td><a class="dotted" href="#">FN20261-2</a></td><td>NFPO zivju pārstrādes uzņēmums</td><td>Turaidas iela 24, Liepāja, LV-3414, Latvia</td><td>Processing</td><td>Latvia</td><td>Sprat (Sprattus sprattus) - Baltic Sea (ICES SD22-32)</td><td>&mdash;</td></tr>
+                  <tr><td><a class="dotted" href="#">FN20261-3</a></td><td>NRZO koplietošanas laivu piestātnes</td><td>Zemgales iela 4, Liepāja, LV-3414, Latvia</td><td>Dock &amp; Storage</td><td>Latvia</td><td>&mdash;</td><td>&mdash;</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Units of Assessment -->
+        <div class="section">
+          <button class="section-head" aria-expanded="true" aria-controls="sec-uoa">Units of Assessment (1) <span class="chev"></span></button>
+          <div id="sec-uoa" class="section-body">
+            <div class="unit-title">Unit 1</div>
+            <table class="kv"><tbody>
+              <tr><th>Fishing Methods</th><td>Single pelagic trawl, twin pelagic trawl</td></tr>
+              <tr><th>Other Eligible Fishers</th><td>N/A</td></tr>
+              <tr><th>Jurisdiction:</th><td>Mēs parasti makšķerējam Centrālajā Baltijas jūrā, bet ne Rīgas līcī. Mēs vienmēr atradīsimies Latvijas valsts ūdeņos Baltijas jūrā.</td></tr>
+              <tr><th>Zones Included</th><td>N/A</td></tr>
+              <tr><th>Zones Excluded</th><td>N/A</td></tr>
+            </tbody></table>
+          </div>
+        </div>
+
+        <!-- Documents -->
+        <div class="section">
+          <button class="section-head" aria-expanded="false" aria-controls="sec-docs">Documents (0) <span class="chev"></span></button>
+          <div id="sec-docs" class="section-body" hidden><div class="empty">No documents uploaded.</div></div>
+        </div>
+      </div>
+      <div id="t-quotes" class="tab-panel" role="tabpanel" hidden>
+        <p><a href="msc-signed-quote-pdf.html">Signed Quote PDF</a></p>
+      </div>
+      <div id="t-acct" class="tab-panel" role="tabpanel" hidden><div class="empty">Accounting — not designed in this prototype.</div></div>
+    </section>
+
+    <section class="card panel">
+      <div class="tabs" role="tablist" data-tabs>
+        <button role="tab" aria-selected="true" aria-controls="r-tasks">Tasks</button>
+        <button role="tab" aria-selected="false" aria-controls="r-status">Project Status</button>
+        <button role="tab" aria-selected="false" aria-controls="r-tat">Turnaround Times</button>
+        <button role="tab" aria-selected="false" aria-controls="r-notes">Notes</button>
+        <button role="tab" aria-selected="false" aria-controls="r-activity">Activity</button>
+        <button role="tab" aria-selected="false" aria-controls="r-chatter">Chatter</button>
+      </div>
+      <div id="r-tasks" class="tab-panel" role="tabpanel">
+        <div class="task-card">
+          <h3><span class="task-icon">!</span>Assigned to Me</h3>
+          <table>
+            <thead><tr><th>Task</th><th>Assigned</th><th>Due</th><th>Status</th></tr></thead>
+            <tbody><tr><td><a href="#">App Review</a></td><td><a class="dotted" href="#">&#128100; Me</a></td><td>19-Apr-2026</td><td>Not Started</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+      <div id="r-status" class="tab-panel" role="tabpanel" hidden><div class="empty">Project Status — not designed in this prototype.</div></div>
+      <div id="r-tat" class="tab-panel" role="tabpanel" hidden><div class="empty">Turnaround Times — not designed in this prototype.</div></div>
+      <div id="r-notes" class="tab-panel" role="tabpanel" hidden><div class="empty">Notes — not designed in this prototype.</div></div>
+      <div id="r-activity" class="tab-panel" role="tabpanel" hidden><div class="empty">Activity — not designed in this prototype.</div></div>
+      <div id="r-chatter" class="tab-panel" role="tabpanel" hidden><div class="empty">Chatter — not designed in this prototype.</div></div>
+    </section>
+  </div>
+</main>
+
+<script src="harmony.js"></script>
+</body>
+</html>

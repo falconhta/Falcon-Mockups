@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seafood (MSC) – Sales Dashboard (Signed Quote) · Harmony System</title>
+<link rel="stylesheet" href="harmony.css">
+</head>
+<body data-nav="Home" data-home="msc-sales-dashboard.html">
+
+<main>
+  <div class="home-head">
+    <h1 class="page-heading">Home</h1>
+    <div class="btn-group">
+      <button type="button" data-toast="Dashboard refreshed">Refresh</button>
+      <button type="button" data-toast="Dashboard editor would open here">Edit</button>
+      <button type="button" aria-label="More actions">&#9662;</button>
+    </div>
+  </div>
+
+  <div class="dash">
+    <div class="dash-col">
+      <section class="card widget">
+        <div class="widget-head">
+          <h2>Quote Requests from Client Portal</h2>
+          <div class="widget-tools"><button aria-label="Refresh" data-toast="Widget refreshed">&#8635;</button><button aria-label="Expand" data-toast="Full-screen view would open here">&#x26F6;</button></div>
+        </div>
+        <table class="report">
+          <thead><tr><th>Quote ID</th><th>Account Name</th><th>Status</th><th class="sortable">Date Added</th></tr></thead>
+          <tbody>
+            <tr><td><a href="#">FN-2026-5</a></td><td><a href="#">Ocean's Best</a></td><td>Request from Customer Portal</td><td>10-Mar-2026</td></tr>
+            <tr><td><a href="#">FN-2026-3</a></td><td><a href="#">Trident Seafoods</a></td><td>Request from Customer Portal</td><td>10-Mar-2026</td></tr>
+          </tbody>
+        </table>
+        <div class="widget-foot"><a href="#">View Report (All Quotes)</a><span>As of Mar 10, 2026, 9:32 AM</span></div>
+      </section>
+
+      <section class="card widget">
+        <div class="widget-head">
+          <h2>Projects That Are Paused</h2>
+          <div class="widget-tools"><button aria-label="Refresh" data-toast="Widget refreshed">&#8635;</button><button aria-label="Expand" data-toast="Full-screen view would open here">&#x26F6;</button></div>
+        </div>
+        <table class="report">
+          <thead><tr><th class="sortable">Project ID</th><th>Account Name</th><th>Reason for Hold</th></tr></thead>
+          <tbody>
+            <tr><td><a href="#">FN-2025-501</a></td><td><a href="#">Bumble Bee Foods</a></td><td>Waiting on Samples</td></tr>
+            <tr><td><a href="#">FN-2025-475</a></td><td><a href="#">Pacific Seafood</a></td><td>Non Payment</td></tr>
+          </tbody>
+        </table>
+        <div class="widget-foot"><a href="#">View Report (All Projects)</a><span>As of Mar 10, 2026, 9:32 AM</span></div>
+      </section>
+    </div>
+
+    <div class="dash-col">
+      <section class="card widget">
+        <div class="widget-head">
+          <h2>Signed Quotes - Waiting on Client Data</h2>
+          <div class="widget-tools"><button aria-label="Refresh" data-toast="Widget refreshed">&#8635;</button><button aria-label="Expand" data-toast="Full-screen view would open here">&#x26F6;</button></div>
+        </div>
+        <table class="report">
+          <thead><tr><th class="sortable">Due Date</th><th>Account Name</th><th>Project ID</th></tr></thead>
+          <tbody>
+            <tr><td>10-Mar-2026</td><td class="trunc"><a href="msc-collecting-data-in-progress.html" title="Nacionālā zvejniecības ražotāju organizācija">Nacionālā zvejniecības ražotāju organizācija</a></td><td><a href="msc-collecting-data-in-progress.html">FN-2026-1</a></td></tr>
+            <tr><td>10-Mar-2026</td><td><a href="#">Devi Fisheries Limited</a></td><td><a href="#">FN-2025-558</a></td></tr>
+          </tbody>
+        </table>
+        <div class="widget-foot"><a href="#">View Report (All Signed Quotes - Waiting on Client Data)</a><span>As of Mar 10, 2026, 9:32 AM</span></div>
+      </section>
+      <aside class="sticky-note">For purposes of the prototype, click on "<b>Nacionālā zvejniecības ražotāju organizācija</b>" to review the project.</aside>
+    </div>
+  </div>
+</main>
+
+<script src="harmony.js"></script>
+</body>
+</html>

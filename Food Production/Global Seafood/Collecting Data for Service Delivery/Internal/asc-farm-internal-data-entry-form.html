@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seafood (ASC FARM) – Internal Data Entry Form · Harmony System</title>
+<link rel="stylesheet" href="harmony.css">
+</head>
+<body data-nav="Projects" data-standard="Aquaculture Stewardship Council (ASC) FARM v2.01" data-home="asc-farm-sales-dashboard.html">
+
+<main>
+  <section class="card form-head">
+    <h2>Data Entry: Certified Parts List</h2>
+    <div class="btn-row">
+      <a class="pill" href="asc-farm-collecting-data-in-progress.html">Cancel</a>
+      <a class="pill brand" href="asc-farm-collecting-data-complete.html">Submit Changes</a>
+    </div>
+  </section>
+
+  <section class="card form-body">
+    To enter your product certified parts list(s), you have two options:
+    <ol>
+      <li>Download the template .xlsx file below, enter your data, then reupload the filled out file below to populate the data.<br>
+        <button class="pill" type="button" data-toast="Template download would start here">&#10515; Download Template</button></li>
+      <li>Enter your formula information manually in the sections for each trade name / model below</li>
+    </ol>
+
+    <div class="form-subhead">
+      <h3>Upload your Certified Parts List (3 trade names):</h3>
+      <button class="pill" type="button" data-toast="File picker would open here">&#10514; Reupload Formulas</button>
+    </div>
+
+    <div id="models"></div>
+  </section>
+</main>
+
+<template id="model-tpl">
+  <div class="section">
+    <button class="section-head" aria-expanded="false">
+      <span class="title"><span class="name"></span><span class="status-badge"></span></span>
+      <span class="chev"></span>
+    </button>
+    <div class="section-body" hidden>
+      <h4>Tradename / Model Information:</h4>
+      <table class="grid narrow"><tbody>
+        <tr><th>Component</th><td>Filter Cartridge</td></tr>
+        <tr><th>Is Unit Volume less than 0.25L?</th><td>No</td></tr>
+        <tr><th>Unit Volume (L)</th><td>1.02</td></tr>
+        <tr><th>Max Rated Pressure (PSI)</th><td>125</td></tr>
+        <tr><th>Is the recommended life of this product 1 year or less?</th><td>Yes</td></tr>
+        <tr><th>Is the entire product (housing included) being replaced at this time?</th><td>Yes</td></tr>
+        <tr><th>Flushing instructions as directed by product literature</th><td>Flush at full flow for five (5) minutes</td></tr>
+        <tr><th>Additional Standards</th><td>CSA B483.1, Low lead footnote</td></tr>
+      </tbody></table>
+
+      <h4>Certified Parts List:</h4>
+      <div class="parts-scroll">
+        <table class="parts">
+          <thead><tr>
+            <th>Exploded<br>Diagram #</th><th>Wetted Part<br>(Yes/No)</th><th>Primary or<br>Alternate</th><th>Part Description</th>
+            <th>Part Number</th><th>Part DCC<br>(if known)</th><th>Supplier / Distributor /<br>Molder name</th>
+            <th>Formulator Name (If your<br>facility is the supplier)</th><th>Material Type</th>
+            <th>Complete Material Trade Name or<br>Sub-assembly Model Number</th><th>Color</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button class="add-row" type="button">+ Add Row</button>
+    </div>
+  </div>
+</template>
+
+<script>
+  // Prototype data, as entered in the Axure source (same parts list for every trade name).
+  const MODELS = [
+    { name: 'K00540', complete: true },
+    { name: 'K00541', complete: true },
+    { name: 'K00542', complete: false }
+  ];
+  const PARTS = [
+    ['1', 'Yes', 'Primary', 'HOUSING S2, MOLDED RF WELD', 'EV316260', '', 'Colonial Engineering', 'Asahi Kasai/Clariant', 'GF30 PP', 'Thermylene P8-30FG-W241, NT101/PP72820587-ZN', 'Cool Grey'],
+    ['1', 'Yes', 'Primary', 'HOUSING S2, MOLDED RF WELD', 'EV316260', '', 'Colonial Engineering', 'Kingfa/Clariant', 'GF30 PP', 'GFPP-30 SFKP3304/PP72820587-ZN', 'Cool Grey'],
+    ['5', 'No', 'Primary', 'CAP ASSY-M3 OPEN RF WELD', 'EV316272', '', 'Pentair Hanover Park', '', 'Assembly', '', ''],
+    ['5, 1', 'Yes', 'Alternate', 'CP-M3 OPEN MOLDED RF WELD', 'EV316271', '', 'Colonial Engineering', 'Asahi Kasai/Clariant', 'GF30 PP', 'Thermylene P8-30FG-W241', 'Cool Grey'],
+    ['5, 1', 'Yes', 'Primary', 'CAP-M3 HIC INSERT MOLDED', 'EV316271', '', 'Colonial Engineering', 'Kingfa/Clariant', 'GF30 PP', 'GFPP-30 SFKP3304/PP72820587-ZN', 'Cool Grey'],
+    ['5, 2', 'Yes', 'Alternate', 'CAP-M3 HIC INSERT MOLDED', 'EV316273', '', 'McDonald Plastics', 'Lyondell Basell', 'PP', 'Pro-fax 7523', 'Natural'],
+    ['5, 2', 'Yes', 'Primary', 'O-RING QC SMALL', 'EV316273', '', 'McDonald Plastics', 'INEOS', 'PP', 'L12Z-01', 'Natural'],
+    ['5, 3', 'Yes', 'Alternate', 'O-RING QC SMALL', 'EV303800', '', 'MINNESOTA RUBBER', 'MINNESOTA RUBBER', 'EPDM', '559PE', 'Black'],
+    ['5, 3', 'Yes', 'Alternate', 'O-RING QC SMALL', 'EV303800', '', 'MINNESOTA RUBBER', 'MINNESOTA RUBBER', 'EPDM', '212N', 'Black'],
+    ['5, 3', 'Yes', 'Alternate', 'O-RING QC SMALL', 'EV303800', '', 'SUMMERHILL', 'BODEDEYNAMIC, GMBH', 'EPDM', '70EP111P', 'Black']
+  ];
+  const WIDTHS = [90, 0, 0, 170, 90, 70, 160, 160, 100, 260, 90]; // px; 0 = select
+  const SELECTS = { 1: ['Yes', 'No'], 2: ['Primary', 'Alternate'] };
+
+  function cell(value, i) {
+    const td = document.createElement('td');
+    let el;
+    if (SELECTS[i]) {
+      el = document.createElement('select');
+      SELECTS[i].forEach(o => el.add(new Option(o, o, false, o === value)));
+    } else {
+      el = document.createElement('input');
+      el.type = 'text';
+      el.value = value;
+      el.style.width = WIDTHS[i] + 'px';
+    }
+    td.append(el);
+    return td;
+  }
+  function row(values) {
+    const tr = document.createElement('tr');
+    values.forEach((v, i) => tr.append(cell(v, i)));
+    return tr;
+  }
+
+  const tpl = document.getElementById('model-tpl');
+  const host = document.getElementById('models');
+  MODELS.forEach((m, idx) => {
+    const node = tpl.content.cloneNode(true);
+    const head = node.querySelector('.section-head');
+    const body = node.querySelector('.section-body');
+    body.id = 'model-' + idx;
+    head.setAttribute('aria-controls', body.id);
+    node.querySelector('.name').textContent = 'Tradename/ Model: ' + m.name;
+    const badge = node.querySelector('.status-badge');
+    badge.textContent = m.complete ? 'Completed' : 'Incomplete';
+    badge.classList.add(m.complete ? 'ok' : 'bad');
+    const tbody = node.querySelector('.parts tbody');
+    PARTS.forEach(p => tbody.append(row(p)));
+    node.querySelector('.add-row').addEventListener('click', () => tbody.append(row(['', 'Yes', 'Primary', '', '', '', '', '', '', '', ''])));
+    host.append(node);
+  });
+</script>
+<script src="harmony.js"></script>
+</body>
+</html>
