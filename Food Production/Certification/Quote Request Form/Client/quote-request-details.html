@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a Quote – Details · NSF</title>
+<link rel="stylesheet" href="client.css">
+</head>
+<body>
+<!-- Interactive mockup. client.js runs every control on this page.
+     A follow-up question sits right after the question that triggers it:
+     data-show-when="Yes" shows it when that answer is picked ("|" separates several answers). -->
+<header>
+  <div class="utility">
+    <ul class="wrap">
+      <li><a href="#" data-toast="Careers">Careers</a></li>
+      <li><a href="#" data-toast="Client Login">Client Login</a></li>
+      <li><a href="#" data-toast="The geography menu"><svg class="icon" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Geography: United States (US English)<svg class="icon chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></a></li>
+    </ul>
+  </div>
+  <div class="wrap brand"><a href="#" data-toast="The NSF home page"><img src="nsf-logo.png" alt="NSF"></a></div>
+</header>
+<div class="hero">
+  <svg viewBox="0 0 1280 151" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="hero-bg"><stop offset="0" stop-color="#14244e"/><stop offset=".6" stop-color="#62938b"/><stop offset="1" stop-color="#4a7480"/></linearGradient>
+      <linearGradient id="hero-disc"><stop offset="0" stop-color="#14244e"/><stop offset=".25" stop-color="#1b3058"/><stop offset="1" stop-color="#8fd4b4"/></linearGradient>
+      <clipPath id="hero-right"><path d="M750 0C765 60 785 110 811 151H1280V0Z"/></clipPath>
+    </defs>
+    <rect width="1280" height="151" fill="url(#hero-bg)"/>
+    <circle cx="1000" cy="250" r="262" fill="#8fd4b4" opacity=".25"/>
+    <g clip-path="url(#hero-right)"><path d="M740 0H1000V151H740Z" fill="#8fd4b4"/><circle cx="1000" cy="250" r="262" fill="url(#hero-disc)"/></g>
+  </svg>
+  <div class="wrap"><p>Get a Quote</p></div>
+</div>
+<nav class="steps" aria-label="Quote request steps">
+  <ol class="wrap">
+    <li><a href="#" data-toast="Basic Information">Basic Information</a></li>
+    <li><a href="#" data-toast="Services">Services</a></li>
+    <li aria-current="step">Details</li>
+  </ol>
+</nav>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>Details</h1>
+    <div class="tip-wrap protect-wrap"><button type="button" class="protect" data-tip="protect-tip" aria-expanded="false">How We Protect Your Information <svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+      <div class="tip" id="protect-tip" role="note" hidden>NSF agrees to treat all information you provide through this system as confidential and to use it solely for the purpose of evaluating a potential business relationship and preparing a quote for the requested services. NSF will only disclose your information as necessary to prepare the quote or as required by law, and any such disclosure will be made only to individuals or entities bound by obligations of confidentiality. If you elect to proceed with services, the terms governing those services, including confidentiality obligations, will be set forth in your applicable services agreement with NSF.</div></div>
+    <button type="button" class="btn primary large" data-toast="Message NSF Team"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 7l9 6 9-6"/></svg>Message NSF Team</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Service types">
+    <button type="button" class="tab" role="tab" aria-selected="true">Certification<span class="dot"></span><span class="visually-hidden"> (information needed)</span></button>
+  </div>
+
+    <!-- ===== BRCGS Food Safety ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="brcgs-food-safety-head" aria-expanded="false" aria-controls="brcgs-food-safety-body"><span>BRCGS Food Safety</span> <span class="badge">Information Needed</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="brcgs-food-safety-body" role="region" aria-labelledby="brcgs-food-safety-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="brcgs-food-safety-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="brcgs-food-safety-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="brcgs-food-safety-copy-from">Service to copy from</label>
+            <select class="control" id="brcgs-food-safety-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Transfer</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend>Are you transferring from another Certification Body? <span class="req" aria-hidden="true">*</span></legend>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-are-you-transferring-from-another-certification-body" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-are-you-transferring-from-another-certification-body" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question">
+                <label for="brcgs-food-safety-when-does-your-current-certificate-expire">When does your current certificate expire? <span class="req" aria-hidden="true">*</span></label>
+                <div class="search date w-s"><input class="control" type="text" id="brcgs-food-safety-when-does-your-current-certificate-expire" placeholder="DD-Mon-YYYY" required><button type="button" class="date-btn" aria-label="Choose a date"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></button><input type="date" class="date-native" tabindex="-1" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="field question tip-wrap with-info">
+              <label for="brcgs-food-safety-employee-count-of-your-largest-shift-2">Employee count of your largest shift: <span class="req" aria-hidden="true">*</span></label>
+              <button type="button" class="info" data-tip="brcgs-food-safety-employee-count-of-your-largest-shift-2-tip" aria-expanded="false" aria-label="More information: Employee count of your largest shift:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+              <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="brcgs-food-safety-employee-count-of-your-largest-shift-2" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+              <div class="tip" id="brcgs-food-safety-employee-count-of-your-largest-shift-2-tip" role="note" hidden>Number of employees – as full-time equivalent employees per main/largest shift including seasonal workers.</div>
+            </div>
+            <div class="field question">
+              <label for="brcgs-food-safety-how-many-haccp-plans-do-you-have">How many HACCP plans do you have? <span class="req" aria-hidden="true">*</span></label>
+              <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="brcgs-food-safety-how-many-haccp-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+            </div>
+            <div class="field question">
+              <label for="brcgs-food-safety-how-many-haccp-studies-do-you-have">How many HACCP Studies do you have? <span class="req" aria-hidden="true">*</span></label>
+              <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="brcgs-food-safety-how-many-haccp-studies-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+            </div>
+            <div class="field question">
+              <label for="brcgs-food-safety-how-many-food-safety-plans-do-you-have">How many Food Safety Plans do you have? <span class="req" aria-hidden="true">*</span></label>
+              <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="brcgs-food-safety-how-many-food-safety-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+            </div>
+            <div class="pair even w-xl">
+              <div class="field question">
+                <label for="brcgs-food-safety-total-size-of-your-production-area">Total size of your production area: <span class="req" aria-hidden="true">*</span></label>
+                <input class="control" type="number" min="0" step="any" id="brcgs-food-safety-total-size-of-your-production-area" required>
+              </div>
+              <div class="field question">
+                <label for="brcgs-food-safety-size-of-production-area-units">Size of production area units: <span class="req" aria-hidden="true">*</span></label>
+                <select class="control" id="brcgs-food-safety-size-of-production-area-units" required>
+                  <option>To be provided by business</option>
+                </select>
+              </div>
+            </div>
+            <fieldset class="field question">
+              <legend>Do you have onsite storage/warehousing? <span class="req" aria-hidden="true">*</span></legend>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-do-you-have-onsite-storage-warehousing" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-do-you-have-onsite-storage-warehousing" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="pair even w-xl">
+                <div class="field question">
+                  <label for="brcgs-food-safety-onsite-storage-warehouse-size">Onsite storage/warehouse size: <span class="req" aria-hidden="true">*</span></label>
+                  <input class="control" type="number" min="0" step="any" id="brcgs-food-safety-onsite-storage-warehouse-size" required>
+                </div>
+                <div class="field question">
+                  <label for="brcgs-food-safety-onsite-storage-warehouse-size-units">Onsite storage/warehouse size units: <span class="req" aria-hidden="true">*</span></label>
+                  <select class="control" id="brcgs-food-safety-onsite-storage-warehouse-size-units" required>
+                    <option>To be provided by business</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question tip-wrap">
+              <legend>Are there additional locations which will be included as part of the audit/certification? <span class="req" aria-hidden="true">*</span> <button type="button" class="info" data-tip="brcgs-food-safety-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" aria-expanded="false" aria-label="More information: Are there additional locations which will be included as part of the audit/certification?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button></legend>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="Yes"> <span>Yes</span></label>
+              <div class="tip" id="brcgs-food-safety-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" role="note" hidden>This includes any offsite processing or warehouse locations owned and managed by the company or sites where animals are kept or handled.</div>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="repeat" data-repeat="Additional Location">
+                <div class="repeat-item">
+                  <div class="sub-head"><h4>Additional Location 1</h4></div>
+                  <div class="sub-box stack">
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field">
+                          <label for="brcgs-food-safety-facility-name">Facility Name: <span class="req" aria-hidden="true">*</span></label>
+                          <input class="control" type="text" id="brcgs-food-safety-facility-name" required>
+                        </div>
+                        <fieldset class="field">
+                          <legend>Location Type: <span class="req" aria-hidden="true">*</span></legend>
+                          <label class="choice"><input type="radio" name="brcgs-food-safety-location-type" value="Warehouse"> <span>Warehouse</span></label>
+                          <label class="choice"><input type="radio" name="brcgs-food-safety-location-type" value="Processing"> <span>Processing</span></label>
+                          <label class="choice"><input type="radio" name="brcgs-food-safety-location-type" value="Animal location"> <span>Animal location</span></label>
+                        </fieldset>
+                        <div class="field" data-address>
+                          <label for="brcgs-food-safety-facility-address">Facility Address: <span class="req" aria-hidden="true">*</span></label>
+                          <div class="search"><input class="control" type="text" id="brcgs-food-safety-facility-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <label for="brcgs-food-safety-street">Street: <span class="req" aria-hidden="true">*</span></label>
+                          <input class="control" type="text" id="brcgs-food-safety-street" required>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="brcgs-food-safety-city">City: <span class="req" aria-hidden="true">*</span></label>
+                            <input class="control" type="text" id="brcgs-food-safety-city" required>
+                          </div>
+                          <div class="field">
+                            <label for="brcgs-food-safety-province-state">Province/State: <span class="req" aria-hidden="true">*</span></label>
+                            <input class="control" type="text" id="brcgs-food-safety-province-state" required>
+                          </div>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="brcgs-food-safety-postal-code">Postal Code: <span class="req" aria-hidden="true">*</span></label>
+                            <input class="control" type="text" id="brcgs-food-safety-postal-code" required>
+                          </div>
+                          <div class="field">
+                            <label for="brcgs-food-safety-country">Country: <span class="req" aria-hidden="true">*</span></label>
+                            <input class="control" type="text" id="brcgs-food-safety-country" required>
+                          </div>
+                        </div>
+                        <div class="placeholder">Map of the selected address (placeholder)</div>
+                      </div>
+                      <div class="stack">
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="brcgs-food-safety-distance-from-main-facility">Distance from main facility: <span class="req" aria-hidden="true">*</span></label>
+                            <input class="control" type="number" min="0" step="any" id="brcgs-food-safety-distance-from-main-facility" required>
+                          </div>
+                          <div class="field">
+                            <label for="brcgs-food-safety-distance-units">Distance units: <span class="req" aria-hidden="true">*</span></label>
+                            <select class="control" id="brcgs-food-safety-distance-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="brcgs-food-safety-location-size">Location size: <span class="req" aria-hidden="true">*</span></label>
+                            <input class="control" type="number" min="0" step="any" id="brcgs-food-safety-location-size" required>
+                          </div>
+                          <div class="field">
+                            <label for="brcgs-food-safety-location-size-units">Location size units: <span class="req" aria-hidden="true">*</span></label>
+                            <select class="control" id="brcgs-food-safety-location-size-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="field">
+                          <label for="brcgs-food-safety-employee-count-of-your-largest-shift">Employee count of your largest shift: <span class="req" aria-hidden="true">*</span></label>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="brcgs-food-safety-employee-count-of-your-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="add" data-add>+ Add Additional Location</button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Products</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend>Is your product seasonal? <span class="req" aria-hidden="true">*</span></legend>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-is-your-product-seasonal" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-is-your-product-seasonal" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Production</h3>
+          <div class="block-box">
+            <div class="field question tip-wrap with-info" data-list="list-brcgs-risk-level">
+              <label for="brcgs-food-safety-what-is-your-operational-risk-level">What is your operational risk level? <span class="req" aria-hidden="true">*</span></label>
+              <button type="button" class="info" data-tip="brcgs-food-safety-what-is-your-operational-risk-level-tip" aria-expanded="false" aria-label="More information: What is your operational risk level?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+              <span class="hint" id="brcgs-food-safety-what-is-your-operational-risk-level-hint">Select all that apply</span>
+              <div class="search w-m"><input class="control" type="text" id="brcgs-food-safety-what-is-your-operational-risk-level" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="brcgs-food-safety-what-is-your-operational-risk-level-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+              <ul class="chips" aria-label="Selected"></ul>
+              <div class="tip" id="brcgs-food-safety-what-is-your-operational-risk-level-tip" role="note" hidden>For guidance to determine if your operations have an applicable risk level please review the BRCGS Food Safety standard under Appendix 2 - Production risk zones – high risk, high care and ambient high care</div>
+            </div>
+            <div class="followup stack" data-show-when="Ambient high care|High risk|High care" hidden>
+              <div class="field question">
+                <label for="brcgs-food-safety-please-specify-the-number-of-risk-areas">Please specify the number of risk areas: <span class="req" aria-hidden="true">*</span></label>
+                <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="brcgs-food-safety-please-specify-the-number-of-risk-areas" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+              </div>
+            </div>
+            <fieldset class="field question">
+              <legend>Do you have any traded goods? <span class="req" aria-hidden="true">*</span></legend>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-do-you-have-any-traded-goods" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="brcgs-food-safety-do-you-have-any-traded-goods" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <fieldset class="field question">
+                <legend>Should traded goods be included or excluded from the scope of your audit? <span class="req" aria-hidden="true">*</span></legend>
+                <label class="choice"><input type="radio" name="brcgs-food-safety-should-traded-goods-be-included-or-excluded-from-the-scope-of-your-audit" value="Included"> <span>Included</span></label>
+                <label class="choice"><input type="radio" name="brcgs-food-safety-should-traded-goods-be-included-or-excluded-from-the-scope-of-your-audit" value="Excluded"> <span>Excluded</span></label>
+              </fieldset>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+  <div class="form-actions">
+    <button type="button" class="btn large" data-toast="The previous step (Services)">Previous</button>
+    <button type="button" class="btn primary large" data-toast="The page after Submit">Submit</button>
+  </div>
+
+  <!-- Options for the "Select all that apply" search fields -->
+  <datalist id="list-brcgs-risk-level">
+    <option value="Ambient high care"></option>
+    <option value="High risk"></option>
+    <option value="High care"></option>
+    <option value="None of the above"></option>
+  </datalist>
+</main>
+<footer class="disclaimer">Use of NSF consulting services or attending NSF training sessions does not provide an advantage, nor is it linked in any way to the granting of certification.</footer>
+<div class="toast" role="status" hidden></div>
+<script src="client.js"></script>
+</body>
+</html>
