@@ -1369,6 +1369,343 @@
       </div>
     </section>
 
+    <!-- ===== IFS Logistics ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="ifs-logistics-head" aria-expanded="false" aria-controls="ifs-logistics-body"><span>IFS Logistics</span> <span class="badge">Information Needed</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="ifs-logistics-body" role="region" aria-labelledby="ifs-logistics-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="ifs-logistics-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="ifs-logistics-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="ifs-logistics-copy-from">Service to copy from</label>
+            <select class="control" id="ifs-logistics-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Transfer</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Are you transferring from another Certification Body?</legend>
+              <label class="choice"><input type="radio" name="ifs-logistics-are-you-transferring-from-another-certification-body" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="ifs-logistics-are-you-transferring-from-another-certification-body" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question">
+                <label for="ifs-logistics-when-does-your-current-certificate-expire"><span class="req" aria-hidden="true">*</span> When does your current certificate expire?</label>
+                <div class="search date w-s"><input class="control" type="text" id="ifs-logistics-when-does-your-current-certificate-expire" placeholder="DD-Mon-YYYY" required><button type="button" class="date-btn" aria-label="Choose a date"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></button><input type="date" class="date-native" tabindex="-1" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="pair even">
+                  <div class="field question">
+                    <label for="ifs-logistics-onsite-storage-warehouse-size"><span class="req" aria-hidden="true">*</span> Onsite storage/warehouse size:</label>
+                    <input class="control" type="number" min="0" step="any" id="ifs-logistics-onsite-storage-warehouse-size" required>
+                  </div>
+                  <div class="field question">
+                    <label for="ifs-logistics-size-of-storage-warehouse-units"><span class="req" aria-hidden="true">*</span> Size of storage/warehouse units:</label>
+                    <select class="control" id="ifs-logistics-size-of-storage-warehouse-units" required>
+                      <option>Please select...</option>
+                      <option>Square Meters</option>
+                      <option>Square feet</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field question tip-wrap with-info">
+                  <label for="ifs-logistics-employee-count"><span class="req" aria-hidden="true">*</span> Employee count:</label>
+                  <button type="button" class="info" data-tip="ifs-logistics-employee-count-tip" aria-expanded="false" aria-label="More information: Employee count:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-logistics-employee-count" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="ifs-logistics-employee-count-tip" role="note" hidden>Include part time workers, shift workers, temporary staff, administrative people, etc. (considering the total maximum number of employees over a year).</div>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="field question">
+                  <label for="ifs-logistics-how-many-haccp-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-logistics-how-many-haccp-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="ifs-logistics-how-many-haccp-studies-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP Studies do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-logistics-how-many-haccp-studies-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="ifs-logistics-how-many-food-safety-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many Food Safety Plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-logistics-how-many-food-safety-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question tip-wrap">
+              <legend><span class="req" aria-hidden="true">*</span> Are there additional locations which will be included as part of the audit/certification? <button type="button" class="info" data-tip="ifs-logistics-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" aria-expanded="false" aria-label="More information: Are there additional locations which will be included as part of the audit/certification?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button></legend>
+              <label class="choice"><input type="radio" name="ifs-logistics-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="ifs-logistics-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="Yes"> <span>Yes</span></label>
+              <div class="tip" id="ifs-logistics-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" role="note" hidden>This includes any offsite processing or warehouse locations owned and managed by the company or sites where animals are kept or handled.</div>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="repeat" data-repeat="Additional Location">
+                <div class="repeat-item">
+                  <div class="sub-head"><h4>Additional Location 1</h4></div>
+                  <div class="sub-box stack">
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field">
+                          <label for="ifs-logistics-facility-name"><span class="req" aria-hidden="true">*</span> Facility Name:</label>
+                          <input class="control" type="text" id="ifs-logistics-facility-name" required>
+                        </div>
+                        <fieldset class="field">
+                          <legend><span class="req" aria-hidden="true">*</span> Location Type:</legend>
+                          <label class="choice"><input type="radio" name="ifs-logistics-location-type" value="Warehouse"> <span>Warehouse</span></label>
+                          <label class="choice"><input type="radio" name="ifs-logistics-location-type" value="Processing"> <span>Processing</span></label>
+                          <label class="choice"><input type="radio" name="ifs-logistics-location-type" value="Animal location"> <span>Animal location</span></label>
+                        </fieldset>
+                        <div class="field" data-address>
+                          <label for="ifs-logistics-facility-address"><span class="req" aria-hidden="true">*</span> Facility Address:</label>
+                          <div class="search"><input class="control" type="text" id="ifs-logistics-facility-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <label for="ifs-logistics-street"><span class="req" aria-hidden="true">*</span> Street:</label>
+                          <input class="control" type="text" id="ifs-logistics-street" required>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="ifs-logistics-city"><span class="req" aria-hidden="true">*</span> City:</label>
+                            <input class="control" type="text" id="ifs-logistics-city" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-logistics-province-state"><span class="req" aria-hidden="true">*</span> Province/State:</label>
+                            <input class="control" type="text" id="ifs-logistics-province-state" required>
+                          </div>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="ifs-logistics-postal-code"><span class="req" aria-hidden="true">*</span> Postal Code:</label>
+                            <input class="control" type="text" id="ifs-logistics-postal-code" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-logistics-country"><span class="req" aria-hidden="true">*</span> Country:</label>
+                            <input class="control" type="text" id="ifs-logistics-country" required>
+                          </div>
+                        </div>
+                        <div class="placeholder">Map of the selected address (placeholder)</div>
+                      </div>
+                      <div class="stack">
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="ifs-logistics-distance-from-main-facility"><span class="req" aria-hidden="true">*</span> Distance from main facility:</label>
+                            <input class="control" type="number" min="0" step="any" id="ifs-logistics-distance-from-main-facility" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-logistics-distance-units"><span class="req" aria-hidden="true">*</span> Distance units:</label>
+                            <select class="control" id="ifs-logistics-distance-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="ifs-logistics-location-size"><span class="req" aria-hidden="true">*</span> Location size:</label>
+                            <input class="control" type="number" min="0" step="any" id="ifs-logistics-location-size" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-logistics-location-size-units"><span class="req" aria-hidden="true">*</span> Location size units:</label>
+                            <select class="control" id="ifs-logistics-location-size-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="field">
+                          <label for="ifs-logistics-employee-count-of-your-largest-shift"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-logistics-employee-count-of-your-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="add" data-add>+ Add Additional Location</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== IFS Progress Food ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="ifs-progress-food-head" aria-expanded="false" aria-controls="ifs-progress-food-body"><span>IFS Progress Food</span> <span class="badge">Information Needed</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="ifs-progress-food-body" role="region" aria-labelledby="ifs-progress-food-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="ifs-progress-food-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="ifs-progress-food-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="ifs-progress-food-copy-from">Service to copy from</label>
+            <select class="control" id="ifs-progress-food-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Transfer</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Are you transferring from another Certification Body?</legend>
+              <label class="choice"><input type="radio" name="ifs-progress-food-are-you-transferring-from-another-certification-body" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="ifs-progress-food-are-you-transferring-from-another-certification-body" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question">
+                <label for="ifs-progress-food-when-does-your-current-certificate-expire"><span class="req" aria-hidden="true">*</span> When does your current certificate expire?</label>
+                <div class="search date w-s"><input class="control" type="text" id="ifs-progress-food-when-does-your-current-certificate-expire" placeholder="DD-Mon-YYYY" required><button type="button" class="date-btn" aria-label="Choose a date"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></button><input type="date" class="date-native" tabindex="-1" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="pair even">
+                  <div class="field question">
+                    <label for="ifs-progress-food-total-size-of-your-production-area"><span class="req" aria-hidden="true">*</span> Total size of your production area:</label>
+                    <input class="control" type="number" min="0" step="any" id="ifs-progress-food-total-size-of-your-production-area" required>
+                  </div>
+                  <div class="field question">
+                    <label for="ifs-progress-food-size-of-production-area-units"><span class="req" aria-hidden="true">*</span> Size of production area units:</label>
+                    <select class="control" id="ifs-progress-food-size-of-production-area-units" required>
+                      <option>To be provided by business</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="pair even">
+                  <div class="field question">
+                    <label for="ifs-progress-food-onsite-storage-warehouse-size"><span class="req" aria-hidden="true">*</span> Onsite storage/warehouse size:</label>
+                    <input class="control" type="number" min="0" step="any" id="ifs-progress-food-onsite-storage-warehouse-size" required>
+                  </div>
+                  <div class="field question">
+                    <label for="ifs-progress-food-size-of-storage-warehouse-units"><span class="req" aria-hidden="true">*</span> Size of storage/warehouse units:</label>
+                    <select class="control" id="ifs-progress-food-size-of-storage-warehouse-units" required>
+                      <option>To be provided by business</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field question tip-wrap with-info">
+                  <label for="ifs-progress-food-employee-count"><span class="req" aria-hidden="true">*</span> Employee count:</label>
+                  <button type="button" class="info" data-tip="ifs-progress-food-employee-count-tip" aria-expanded="false" aria-label="More information: Employee count:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-progress-food-employee-count" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="ifs-progress-food-employee-count-tip" role="note" hidden>Include part time workers, shift workers, temporary staff, administrative people, etc. (considering the total maximum number of employees over a year).</div>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="field question">
+                  <label for="ifs-progress-food-how-many-haccp-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-progress-food-how-many-haccp-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="ifs-progress-food-how-many-haccp-studies-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP Studies do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-progress-food-how-many-haccp-studies-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="ifs-progress-food-how-many-food-safety-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many Food Safety Plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-progress-food-how-many-food-safety-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Are there additional locations which will be included as part of the audit/certification?</legend>
+              <label class="choice"><input type="radio" name="ifs-progress-food-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="ifs-progress-food-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="repeat" data-repeat="Additional Location">
+                <div class="repeat-item">
+                  <div class="sub-head"><h4>Additional Location 1</h4></div>
+                  <div class="sub-box stack">
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field">
+                          <label for="ifs-progress-food-facility-name"><span class="req" aria-hidden="true">*</span> Facility Name:</label>
+                          <input class="control" type="text" id="ifs-progress-food-facility-name" required>
+                        </div>
+                        <fieldset class="field">
+                          <legend><span class="req" aria-hidden="true">*</span> Location Type:</legend>
+                          <label class="choice"><input type="radio" name="ifs-progress-food-location-type" value="Warehouse"> <span>Warehouse</span></label>
+                          <label class="choice"><input type="radio" name="ifs-progress-food-location-type" value="Processing"> <span>Processing</span></label>
+                          <label class="choice"><input type="radio" name="ifs-progress-food-location-type" value="Animal location"> <span>Animal location</span></label>
+                        </fieldset>
+                        <div class="field" data-address>
+                          <label for="ifs-progress-food-facility-address"><span class="req" aria-hidden="true">*</span> Facility Address:</label>
+                          <div class="search"><input class="control" type="text" id="ifs-progress-food-facility-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <label for="ifs-progress-food-street"><span class="req" aria-hidden="true">*</span> Street:</label>
+                          <input class="control" type="text" id="ifs-progress-food-street" required>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="ifs-progress-food-city"><span class="req" aria-hidden="true">*</span> City:</label>
+                            <input class="control" type="text" id="ifs-progress-food-city" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-progress-food-province-state"><span class="req" aria-hidden="true">*</span> Province/State:</label>
+                            <input class="control" type="text" id="ifs-progress-food-province-state" required>
+                          </div>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="ifs-progress-food-postal-code"><span class="req" aria-hidden="true">*</span> Postal Code:</label>
+                            <input class="control" type="text" id="ifs-progress-food-postal-code" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-progress-food-country"><span class="req" aria-hidden="true">*</span> Country:</label>
+                            <input class="control" type="text" id="ifs-progress-food-country" required>
+                          </div>
+                        </div>
+                        <div class="placeholder">Map of the selected address (placeholder)</div>
+                      </div>
+                      <div class="stack">
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="ifs-progress-food-distance-from-main-facility"><span class="req" aria-hidden="true">*</span> Distance from main facility:</label>
+                            <input class="control" type="number" min="0" step="any" id="ifs-progress-food-distance-from-main-facility" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-progress-food-distance-units"><span class="req" aria-hidden="true">*</span> Distance units:</label>
+                            <select class="control" id="ifs-progress-food-distance-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="ifs-progress-food-location-size"><span class="req" aria-hidden="true">*</span> Location size:</label>
+                            <input class="control" type="number" min="0" step="any" id="ifs-progress-food-location-size" required>
+                          </div>
+                          <div class="field">
+                            <label for="ifs-progress-food-location-size-units"><span class="req" aria-hidden="true">*</span> Location size units:</label>
+                            <select class="control" id="ifs-progress-food-location-size-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="field">
+                          <label for="ifs-progress-food-employee-count-of-your-largest-shift"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="ifs-progress-food-employee-count-of-your-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="add" data-add>+ Add Additional Location</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
   <div class="form-actions">
     <button type="button" class="btn large" data-toast="The previous step (Services)">Previous</button>
     <button type="button" class="btn primary large" data-toast="The page after Submit">Submit</button>
