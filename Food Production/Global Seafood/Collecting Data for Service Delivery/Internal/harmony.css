@@ -61,6 +61,8 @@
   --slds-accent: #0176d3;
 }
 * { box-sizing: border-box; }
+/* The scroll bar is always there, so the page does not shift sideways when its content gets taller or shorter. */
+html { overflow-y: scroll; }
 body {
   margin: 0;
   font-family: var(--font-slds); /* SLDS 2 default font on every internal page; the quote PDF page keeps --font-sans (body.pdf) */

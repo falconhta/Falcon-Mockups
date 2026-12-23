@@ -125,7 +125,7 @@
       const n = i + 1;
       const swap = s => s.replace(new RegExp(name + ' \\d+'), `${name} ${n}`);
       const title = $(':scope > .sub-head h4', item) || (item.matches('.shift') && $('label', item));
-      if (title) title.firstChild.nodeValue = swap(title.firstChild.nodeValue);
+      if (title) title.lastChild.nodeValue = swap(title.lastChild.nodeValue);
       if (item.matches('.product-row')) $$('[aria-label]', item).forEach(x => x.setAttribute('aria-label', swap(x.getAttribute('aria-label'))));
       let remove = $$('[data-remove]', item).find(b => b.closest('.repeat-item') === item);
       if (!remove && i > 0) {
@@ -384,6 +384,31 @@
     });
   }
 
+  // They open on hover or keyboard focus. Touch screens have no hover, so a tap opens them there.
+  let tipTimer, pointer = 'mouse';
+  function openTip(button) {
+    clearTimeout(tipTimer);
+    closeTips(button);
+    button.setAttribute('aria-expanded', 'true');
+    document.getElementById(button.dataset.tip).hidden = false;
+  }
+  // The short delay lets the pointer move from the icon onto the explanation.
+  function closeTipsSoon() { clearTimeout(tipTimer); tipTimer = setTimeout(closeTips, 200); }
+  document.addEventListener('pointerdown', e => { pointer = e.pointerType; }, true);
+  document.addEventListener('pointerover', e => {
+    if (e.pointerType === 'touch') return;
+    const b = e.target.closest('[data-tip]');
+    if (b) openTip(b);
+    else if (e.target.closest('.tip')) clearTimeout(tipTimer);
+  });
+  document.addEventListener('pointerout', e => {
+    if (e.pointerType !== 'touch' && e.target.closest('[data-tip], .tip')) closeTipsSoon();
+  });
+  document.addEventListener('focusin', e => {
+    if (e.target.matches('[data-tip]:focus-visible')) openTip(e.target);
+  });
+  document.addEventListener('focusout', e => { if (e.target.matches('[data-tip]')) closeTipsSoon(); });
+
   /* ---- Events ---- */
   document.addEventListener('click', e => {
     const t = e.target;
@@ -399,9 +424,10 @@
       b.setAttribute('aria-expanded', show);
       document.getElementById(b.getAttribute('aria-controls')).hidden = !show;
     } else if ((b = hit('[data-tip]'))) {
-      const show = b.getAttribute('aria-expanded') !== 'true';
-      b.setAttribute('aria-expanded', show);
-      document.getElementById(b.dataset.tip).hidden = !show;
+      if (pointer === 'touch') {
+        if (b.getAttribute('aria-expanded') === 'true') closeTips();
+        else openTip(b);
+      }
     } else if ((b = hit('[data-step]'))) {
       const s = b.closest('.stepper');
       setStepper(s, (parseInt($('input', s).value, 10) || 0) + +b.dataset.step);
@@ -480,8 +506,7 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
       if (open) closeList();
-      const tip = $('[data-tip][aria-expanded="true"]');
-      if (tip) { closeTips(); tip.focus(); }
+      closeTips();
       return;
     }
     if (!e.target.matches('[role="combobox"]')) return;
@@ -498,6 +523,7 @@
     }
   });
 
+  $$('[data-tip]').forEach(b => b.setAttribute('aria-describedby', b.dataset.tip));
   setUpRepeats();
   sync();
   // Browsers can put earlier answers back after a reload.

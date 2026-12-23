@@ -22,13 +22,16 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 :where(p, ol, ul, dl, h4) { margin: 0; }
+/* The scroll bar is always there, so the page does not shift sideways when an accordion opens. */
+html { overflow-y: scroll; }
 body { margin: 0; font: 400 16px/1.25 var(--font); color: var(--navy); background: var(--white); }
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-.wrap { width: 100%; max-width: 944px; margin: 0 auto; padding: 0 16px; }
+/* About 200px free on each side in wide windows: 1520px of content at 1920. Never narrower than the original 912px column unless the window is. */
+.wrap { width: 100%; max-width: clamp(944px, 100% - 368px, 1552px); margin: 0 auto; padding: 0 16px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .icon { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
