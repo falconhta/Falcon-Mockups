@@ -128,7 +128,7 @@
       if (title) title.lastChild.nodeValue = swap(title.lastChild.nodeValue);
       if (item.matches('.product-row')) $$('[aria-label]', item).forEach(x => x.setAttribute('aria-label', swap(x.getAttribute('aria-label'))));
       let remove = $$('[data-remove]', item).find(b => b.closest('.repeat-item') === item);
-      if (!remove && i > 0) {
+      if (!remove && items.length > 1) {
         remove = el('button', { type: 'button', className: 'icon-btn added', innerHTML: TRASH });
         remove.dataset.remove = '';
         ($(':scope > .sub-head', item) || item).append(remove);
@@ -147,7 +147,7 @@
     const suffix = '-copy' + (++copyNumber);
     const ids = $$('[id]', item).map(x => x.id);
     $$('*', item).forEach(x => {
-      ['for', 'aria-describedby', 'aria-controls'].forEach(a => { if (ids.includes(x.getAttribute(a))) x.setAttribute(a, x.getAttribute(a) + suffix); });
+      ['for', 'aria-describedby', 'aria-controls', 'data-tip'].forEach(a => { if (ids.includes(x.getAttribute(a))) x.setAttribute(a, x.getAttribute(a) + suffix); });
       if (x.id) x.id += suffix;
       if (x.name) x.name += suffix;
     });

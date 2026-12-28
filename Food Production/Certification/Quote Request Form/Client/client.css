@@ -89,7 +89,8 @@ button { cursor: pointer; }
 /* ---- Questions and controls ---- */
 .field { min-width: 0; }
 .field > label:not(.choice), .field > .label, legend { display: block; margin: 0 0 6px; padding: 0; line-height: 20px; }
-.question > label:not(.choice), .question > .label, fieldset.question > legend { font-weight: 600; }
+.question > label:not(.choice), .question > .label, fieldset.question > legend,
+.sub-box .field > label:not(.choice), .sub-box fieldset.field > legend { font-weight: 600; }
 .req { color: var(--error); font-weight: 600; }
 .hint { display: block; margin: -4px 0 6px; color: var(--navy-soft); font-size: 13px; font-weight: 400; }
 .note { font-style: italic; }
