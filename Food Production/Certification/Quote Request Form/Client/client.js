@@ -1,8 +1,12 @@
 /* NSF client-facing "Get a Quote" pages – shared mockup behaviour.
    Plain script (no modules) so the pages work when opened straight from a folder.
    Pages describe what they need in the HTML; nothing here is specific to one accordion:
-     data-show-when="Yes"      follow-up, shown when the question just before it has this answer ("|" = or)
+     data-show-when="Yes"      follow-up, shown when the question just before it has this answer ("|" = or;
+                              "2+" = at least two answers picked)
+     data-question="id"       with data-show-when: use the question with that id instead of the one just before
      data-list="list-id"       multi-select search box, options come from the <datalist> with that id
+     data-choices-from="id"    with data-list: only offer the answers picked in the multi-select question with that id
+     data-choices              the same answers as checkboxes, right after a data-choices-from search box (comparison)
      data-address              address search that fills in the address fields around it
      data-repeat="Site"        repeating group; [data-add] adds one, [data-remove] removes one
      data-counts               number stepper that sets how many items the repeating group after it has
@@ -47,10 +51,34 @@
   }
   function syncFollowups(root) {
     $$('[data-show-when]', root).forEach(f => {
-      let q = f.previousElementSibling;
+      let q = f.dataset.question ? document.getElementById(f.dataset.question) : f.previousElementSibling;
       while (q && q.matches('[data-show-when]')) q = q.previousElementSibling;
+      const answers = q ? answersOf(q) : [];
+      const atLeast = /^(\d+)\+$/.exec(f.dataset.showWhen);
       const wanted = f.dataset.showWhen.split('|');
-      f.hidden = !q || !answersOf(q).some(a => wanted.includes(a));
+      f.hidden = atLeast ? answers.length < +atLeast[1] : !answers.some(a => wanted.includes(a));
+    });
+  }
+
+  const allowedIn = field => field.dataset.choicesFrom ? answersOf(document.getElementById(field.dataset.choicesFrom)) : null;
+  // An answer removed from the question above is removed here too.
+  function syncChoices() {
+    $$('[data-choices-from]').forEach(f => {
+      const allowed = allowedIn(f);
+      $$('.chip', f).forEach(c => { if (!allowed.includes(c.dataset.value)) c.remove(); });
+    });
+    $$('[data-choices]').forEach(g => {
+      const f = g.previousElementSibling;
+      const allowed = allowedIn(f);
+      if ($$('input', g).map(b => b.value).join('|') !== allowed.join('|')) {
+        g.replaceChildren(...allowed.map(value => {
+          const box = el('input', { type: 'checkbox', value });
+          box.setAttribute('aria-label', `${g.getAttribute('aria-label')} ${value}`);
+          return el('label', { className: 'choice' }, box, el('span', { textContent: value }));
+        }));
+      }
+      const picked = answersOf(f);
+      $$('input', g).forEach(b => { b.checked = picked.includes(b.value); });
     });
   }
 
@@ -58,7 +86,7 @@
     const q = mark.closest('.field, fieldset');
     if (!q) return true; // a heading for a set of questions
     const products = $('.products', q);
-    if (products) return $$('.repeat-item input[type="text"]', products).some(i => i.value.trim());
+    if (products) return $$('.repeat-item input[type="text"]:not([role="combobox"])', products).some(i => i.value.trim());
     if (q.matches('[data-list]')) return !!$('.chip', q);
     if ($('.upload', q)) return !!$('.upload .file-row', q);
     if ($('.files', q)) return !!$('.files li', q);
@@ -77,6 +105,7 @@
   /* ---- Keep everything derived from the answers up to date ---- */
   function sync() {
     syncFollowups();
+    syncChoices();
     $$('.accordion').forEach(a => {
       const done = isComplete(a);
       const badge = $('.badge', a);
@@ -198,12 +227,14 @@
     } else {
       const chosen = answersOf(field);
       options = $$('option', document.getElementById(field.dataset.list)).map(o => ({ value: o.value, group: o.dataset.group })).filter(o => !chosen.includes(o.value));
+      const allowed = allowedIn(field);
+      if (allowed) options = options.filter(o => allowed.includes(o.value));
     }
     options = options.filter(o => o.value.toLowerCase().includes(query));
     if (field.matches('[data-address]') && !options.length) return;
     const list = el('ul', { className: 'options', id: input.id + '-options' });
     list.setAttribute('role', 'listbox');
-    list.setAttribute('aria-label', labelOf(field));
+    list.setAttribute('aria-label', labelOf(field) || input.getAttribute('aria-label'));
     let group;
     options.forEach((o, i) => {
       if (o.group && o.group !== group) {
@@ -492,6 +523,12 @@
 
   document.addEventListener('input', e => {
     if (e.target.matches('[role="combobox"]')) openList(e.target);
+    const choices = e.target.closest('[data-choices]');
+    if (choices) {
+      const field = choices.previousElementSibling;
+      if (e.target.checked) addChip(field, e.target.value);
+      else $$('.chip', field).filter(c => c.dataset.value === e.target.value).forEach(c => c.remove());
+    }
     if (!e.target.closest('.copy-panel')) sync();
   });
 

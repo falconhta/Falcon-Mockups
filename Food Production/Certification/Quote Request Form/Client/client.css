@@ -71,6 +71,14 @@ button { cursor: pointer; }
 .accordion-head[aria-expanded="true"] .chev { transform: rotate(180deg); }
 .badge { flex: none; padding: 5px 24px; border-radius: 999px; background: var(--error); color: var(--white); font-size: 14px; font-weight: 600; line-height: 17px; }
 .badge.complete { background: var(--success); }
+/* Yellow sticky note for the team, not part of the client design. */
+.proto-note { flex: none; margin-left: auto; padding: 6px 12px; background: var(--note); box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.18); font-size: 14px; font-weight: 600; line-height: 17px; }
+.accordion-head .proto-note + .chev { margin-left: 0; }
+.proto-note.below { width: fit-content; max-width: 640px; margin: 50px auto 0; padding: 12px 16px; line-height: 20px; }
+.proto-note.inside { width: fit-content; max-width: 640px; margin: 0 auto 30px; padding: 12px 16px; line-height: 20px; }
+.proto-note p { margin: 0; }
+.proto-note ul { margin: 6px 0 0; padding-left: 20px; list-style: disc; font-weight: 400; }
+.proto-note ul + p { margin-top: 6px; }
 .accordion-body { padding-top: 30px; }
 .copy-data { display: flex; flex-direction: column; align-items: center; }
 
@@ -131,6 +139,11 @@ input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-o
 .product-row.batches { grid-template-columns: minmax(0, 2.6fr) 140px minmax(0, 1fr) 32px; max-width: none; }
 .product-row + .product-row { margin-top: 18px; }
 .product-row.head { align-items: end; }
+.product-row:has(.chips) { align-items: start; }
+.product-row.three { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); max-width: none; }
+.row-choices { display: grid; gap: 6px; padding-top: 10px; }
+.row-choices .choice { margin-top: 0; }
+.product-row .row-choices input[type="checkbox"] { width: 16px; height: 16px; margin: 2px 0 0; }
 .product-row.head + .product-row { margin-top: 6px; }
 .product-row .center { text-align: center; justify-self: center; }
 .product-row input[type="checkbox"] { width: 26px; height: 26px; margin: 0; accent-color: var(--blue); }
@@ -190,9 +203,13 @@ input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-o
   .cols, .pair, .pair.even { grid-template-columns: minmax(0, 1fr); }
   .accordion-head { flex-wrap: wrap; position: relative; padding-right: 52px; }
   .accordion-head .chev { position: absolute; right: 16px; top: 20px; }
+  .proto-note { margin-left: 0; }
   .page-head h1 { width: 100%; }
   fieldset.indent .choice { margin-left: 0; }
   .product-row.two, .product-row.cert { gap: 0 12px; }
+  .product-row.three { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 12px; }
+  .product-row.three.head > :last-child { display: none; }
+  .product-row.three .row-choices { grid-column: 2; }
   .product-row.cert { grid-template-columns: minmax(0, 1fr) 90px; }
   .product-row.batches { grid-template-columns: minmax(0, 1.5fr) 70px minmax(0, 1fr) 28px; gap: 0 8px; }
   .product-row.head { font-size: 13px; }

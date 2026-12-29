@@ -2654,6 +2654,899 @@
       </div>
     </section>
 
+    <!-- ===== ISO 22000 ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="iso-22000-head" aria-expanded="false" aria-controls="iso-22000-body"><span>ISO 22000</span> <span class="badge">Information Needed</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="iso-22000-body" role="region" aria-labelledby="iso-22000-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="iso-22000-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="iso-22000-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="iso-22000-copy-from">Service to copy from</label>
+            <select class="control" id="iso-22000-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Transfer</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Are you transferring from another Certification Body?</legend>
+              <label class="choice"><input type="radio" name="iso-22000-are-you-transferring-from-another-certification-body" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-22000-are-you-transferring-from-another-certification-body" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question">
+                <label for="iso-22000-when-does-your-current-certificate-expire"><span class="req" aria-hidden="true">*</span> When does your current certificate expire?</label>
+                <div class="search date w-s"><input class="control" type="text" id="iso-22000-when-does-your-current-certificate-expire" placeholder="DD-Mon-YYYY" required><button type="button" class="date-btn" aria-label="Choose a date"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></button><input type="date" class="date-native" tabindex="-1" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Activities</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="field question" data-list="list-fssc-sub-sub-categories">
+                  <label for="iso-22000-sub-sub-categories"><span class="req" aria-hidden="true">*</span> Indicate the FSSC 22000 Sub-sub-category(s) that best align with your operation:</label>
+                  <span class="hint" id="iso-22000-sub-sub-categories-hint">Select all that apply</span>
+                  <div class="search"><input class="control" type="text" id="iso-22000-sub-sub-categories" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-22000-sub-sub-categories-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                  <ul class="chips" aria-label="Selected"></ul>
+                </div>
+              </div>
+              <div class="stack">
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Does your operation perform simple processes?</legend>
+                  <label class="choice"><input type="radio" name="iso-22000-simple-processes" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="iso-22000-simple-processes" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="field question" data-list="list-languages">
+                  <label for="iso-22000-languages-spoken"><span class="req" aria-hidden="true">*</span> What are the languages spoken on site?</label>
+                  <span class="hint" id="iso-22000-languages-spoken-hint">Select all that apply</span>
+                  <div class="search"><input class="control" type="text" id="iso-22000-languages-spoken" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-22000-languages-spoken-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                  <ul class="chips" aria-label="Selected"></ul>
+                </div>
+                <div class="field question" data-list="list-languages">
+                  <label for="iso-22000-languages-written"><span class="req" aria-hidden="true">*</span> What are the languages used in your written documentation?</label>
+                  <span class="hint" id="iso-22000-languages-written-hint">Select all that apply</span>
+                  <div class="search"><input class="control" type="text" id="iso-22000-languages-written" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-22000-languages-written-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                  <ul class="chips" aria-label="Selected"></ul>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="field question tip-wrap with-info">
+                  <label for="iso-22000-employee-count-largest-shift"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                  <button type="button" class="info" data-tip="iso-22000-employee-count-largest-shift-tip" aria-expanded="false" aria-label="More information: Employee count of your largest shift:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-22000-employee-count-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="iso-22000-employee-count-largest-shift-tip" role="note" hidden>Number of production employees per main/largest shift including seasonal workers.</div>
+                </div>
+                <div class="field question tip-wrap with-info">
+                  <label for="iso-22000-employee-count-non-production"><span class="req" aria-hidden="true">*</span> Employee count of your non-production staff:</label>
+                  <button type="button" class="info" data-tip="iso-22000-employee-count-non-production-tip" aria-expanded="false" aria-label="More information: Employee count of your non-production staff:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-22000-employee-count-non-production" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="iso-22000-employee-count-non-production-tip" role="note" hidden>Non-production staff: Non-production staff having an impact on Food Safety</div>
+                </div>
+                <div class="field question tip-wrap with-info">
+                  <label for="iso-22000-haccp-studies"><span class="req" aria-hidden="true">*</span> How many HACCP Studies do you have?</label>
+                  <button type="button" class="info" data-tip="iso-22000-haccp-studies-tip" aria-expanded="false" aria-label="More information: How many HACCP Studies do you have?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-22000-haccp-studies" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="iso-22000-haccp-studies-tip" role="note" hidden>HACCP STUDY: Hazard analysis for a family of products/processes/services with similar hazards and similar processes and technology (e.g. production, packaging, storage or implementation of services)</div>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question tip-wrap">
+              <legend><span class="req" aria-hidden="true">*</span> Are there additional locations that fall under the same legal entity and Food Safety Management System as the primary site that will be included as part of the audit/certification? <button type="button" class="info" data-tip="iso-22000-additional-locations-tip" aria-expanded="false" aria-label="More information: Are there additional locations that fall under the same legal entity and Food Safety Management System as the primary site that will be included as part of the audit/certification?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button></legend>
+              <label class="choice"><input type="radio" name="iso-22000-additional-locations" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-22000-additional-locations" value="Yes"> <span>Yes</span></label>
+              <div class="tip" id="iso-22000-additional-locations-tip" role="note" hidden>This includes any offsite processing or warehouse locations owned/leased and managed by the company.</div>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="repeat" data-repeat="Additional Location">
+                <div class="repeat-item">
+                  <div class="sub-head"><h4>Additional Location 1</h4></div>
+                  <div class="sub-box stack">
+                    <fieldset class="field tip-wrap">
+                      <legend><span class="req" aria-hidden="true">*</span> What type of operations best defines the purpose of the offsite location? <button type="button" class="info" data-tip="iso-22000-location-operations-type-tip" aria-expanded="false" aria-label="More information: What type of operations best defines the purpose of the offsite location?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button></legend>
+                      <label class="choice"><input type="radio" name="iso-22000-location-operations-type" value="Warehouse (Storage only)"> <span>Warehouse (Storage only)</span></label>
+                      <label class="choice"><input type="radio" name="iso-22000-location-operations-type" value="Split-operations"> <span>Split-operations</span></label>
+                      <div class="tip" id="iso-22000-location-operations-type-tip" role="note" hidden>Split operations: Where one manufacturing, processing or service process is split across more than one physical address</div>
+                    </fieldset>
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field" data-list="list-iso-22000-location-sub-sub-categories">
+                          <label for="iso-22000-location-sub-sub-categories"><span class="req" aria-hidden="true">*</span> Sub-sub category</label>
+                          <span class="hint" id="iso-22000-location-sub-sub-categories-hint">Select all that apply</span>
+                          <div class="search"><input class="control" type="text" id="iso-22000-location-sub-sub-categories" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-22000-location-sub-sub-categories-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                          <ul class="chips" aria-label="Selected"></ul>
+                        </div>
+                        <div class="field" data-list="list-languages">
+                          <label for="iso-22000-location-languages-spoken"><span class="req" aria-hidden="true">*</span> What are the languages spoken on site?</label>
+                          <span class="hint" id="iso-22000-location-languages-spoken-hint">Select all that apply</span>
+                          <div class="search"><input class="control" type="text" id="iso-22000-location-languages-spoken" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-22000-location-languages-spoken-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                          <ul class="chips" aria-label="Selected"></ul>
+                        </div>
+                        <div class="field" data-list="list-languages">
+                          <label for="iso-22000-location-languages-written"><span class="req" aria-hidden="true">*</span> What are the languages used in your written documentation?</label>
+                          <span class="hint" id="iso-22000-location-languages-written-hint">Select all that apply</span>
+                          <div class="search"><input class="control" type="text" id="iso-22000-location-languages-written" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-22000-location-languages-written-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                          <ul class="chips" aria-label="Selected"></ul>
+                        </div>
+                      </div>
+                      <div class="stack">
+                        <div class="field tip-wrap with-info">
+                          <label for="iso-22000-location-employee-count-largest-shift"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                          <button type="button" class="info" data-tip="iso-22000-location-employee-count-largest-shift-tip" aria-expanded="false" aria-label="More information: Employee count of your largest shift:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                          <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-22000-location-employee-count-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                          <div class="tip" id="iso-22000-location-employee-count-largest-shift-tip" role="note" hidden>Number of production employees per main/largest shift including seasonal workers.</div>
+                        </div>
+                        <div class="field tip-wrap with-info">
+                          <label for="iso-22000-location-employee-count-non-production"><span class="req" aria-hidden="true">*</span> Employee count of your non-production staff:</label>
+                          <button type="button" class="info" data-tip="iso-22000-location-employee-count-non-production-tip" aria-expanded="false" aria-label="More information: Employee count of your non-production staff:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-22000-location-employee-count-non-production" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                          <div class="tip" id="iso-22000-location-employee-count-non-production-tip" role="note" hidden>Non-production staff: Non-production staff having an impact on Food Safety</div>
+                        </div>
+                        <div class="field tip-wrap with-info">
+                          <label for="iso-22000-location-haccp-studies"><span class="req" aria-hidden="true">*</span> How many HACCP Studies do you have?</label>
+                          <button type="button" class="info" data-tip="iso-22000-location-haccp-studies-tip" aria-expanded="false" aria-label="More information: How many HACCP Studies do you have?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-22000-location-haccp-studies" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                          <div class="tip" id="iso-22000-location-haccp-studies-tip" role="note" hidden>HACCP STUDY: Hazard analysis for a family of products/processes/services with similar hazards and similar processes and technology (e.g. production, packaging, storage or implementation of services)</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field" data-address>
+                          <label for="iso-22000-offsite-location-address"><span class="req" aria-hidden="true">*</span> Offsite Location Address:</label>
+                          <div class="search"><input class="control" type="text" id="iso-22000-offsite-location-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <label for="iso-22000-street"><span class="req" aria-hidden="true">*</span> Street:</label>
+                          <input class="control" type="text" id="iso-22000-street" required>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="iso-22000-city"><span class="req" aria-hidden="true">*</span> City:</label>
+                            <input class="control" type="text" id="iso-22000-city" required>
+                          </div>
+                          <div class="field">
+                            <label for="iso-22000-province-state"><span class="req" aria-hidden="true">*</span> Province/State:</label>
+                            <input class="control" type="text" id="iso-22000-province-state" required>
+                          </div>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="iso-22000-postal-code"><span class="req" aria-hidden="true">*</span> Postal Code:</label>
+                            <input class="control" type="text" id="iso-22000-postal-code" required>
+                          </div>
+                          <div class="field">
+                            <label for="iso-22000-country"><span class="req" aria-hidden="true">*</span> Country:</label>
+                            <input class="control" type="text" id="iso-22000-country" required>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="stack">
+                        <div class="placeholder">Map of the selected address (placeholder)</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="add" data-add>+ Add Additional Location</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== ISO 9001 (incl ISR) ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="iso-9001-head" aria-expanded="false" aria-controls="iso-9001-body"><span>ISO 9001 (incl ISR)</span> <span class="badge">Information Needed</span> <span class="proto-note"><span class="visually-hidden">Prototype note: </span>Needs Review</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="iso-9001-body" role="region" aria-labelledby="iso-9001-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="iso-9001-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="iso-9001-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="iso-9001-copy-from">Service to copy from</label>
+            <select class="control" id="iso-9001-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Transfer</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Are you transferring from another Certification Body?</legend>
+              <label class="choice"><input type="radio" name="iso-9001-transferring" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-9001-transferring" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question">
+                <label for="iso-9001-when-does-your-current-certificate-expire"><span class="req" aria-hidden="true">*</span> When does your current certificate expire?</label>
+                <div class="search date w-s"><input class="control" type="text" id="iso-9001-when-does-your-current-certificate-expire" placeholder="DD-Mon-YYYY" required><button type="button" class="date-btn" aria-label="Choose a date"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></button><input type="date" class="date-native" tabindex="-1" aria-hidden="true"></div>
+              </div>
+              <fieldset class="field question">
+                <legend><span class="req" aria-hidden="true">*</span> Do you have a specific target date to achieve certification?</legend>
+                <label class="choice"><input type="radio" name="iso-9001-target-date" value="No"> <span>No</span></label>
+                <label class="choice"><input type="radio" name="iso-9001-target-date" value="Yes"> <span>Yes</span></label>
+              </fieldset>
+              <div class="followup stack" data-show-when="Yes" hidden>
+                <div class="field question">
+                  <label for="iso-9001-desired-timeline"><span class="req" aria-hidden="true">*</span> What is your desired certification timeline?</label>
+                  <textarea class="control" id="iso-9001-desired-timeline" required></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Activities</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Does your operation include food manufacturing, food packaging, food storage/transport, feed operations or food contact?</legend>
+              <label class="choice"><input type="radio" name="iso-9001-food-operations" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-9001-food-operations" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+          </div>
+        </section>
+        <!-- Sites shows only when the Activities question above is answered No -->
+        <section class="block" data-show-when="No" hidden>
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> What is the preference for site registration?</legend>
+                  <label class="choice"><input type="radio" name="iso-9001-site-registration" value="Individual registration for each location"> <span>Individual registration for each location</span></label>
+                  <label class="choice"><input type="radio" name="iso-9001-site-registration" value="All locations covered by one registration"> <span>All locations covered by one registration</span></label>
+                </fieldset>
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Are there value-added manufacturing / service delivery processes at all or most of the locations?</legend>
+                  <label class="choice"><input type="radio" name="iso-9001-value-added-processes" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="iso-9001-value-added-processes" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+              </div>
+              <div class="stack">
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Are all locations grouped together in one site/area and operate as a single structure?</legend>
+                  <label class="choice"><input type="radio" name="iso-9001-grouped-locations" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="iso-9001-grouped-locations" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+                <fieldset id="iso-9001-single-value-stream" class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Is there a single value stream for all locations?</legend>
+                  <label class="choice"><input type="radio" name="iso-9001-single-value-stream" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="iso-9001-single-value-stream" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+              </div>
+            </div>
+            <div class="cols">
+              <div class="stack">
+                <div class="field question tip-wrap with-info">
+                  <label for="iso-9001-central-function"><span class="req" aria-hidden="true">*</span> Which location is the central function?</label>
+                  <button type="button" class="info" data-tip="iso-9001-central-function-tip" aria-expanded="false" aria-label="More information: Which location is the central function?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <input class="control" type="text" id="iso-9001-central-function" required>
+                  <div class="tip" id="iso-9001-central-function-tip" role="note" hidden>Central Function: Function that is responsible for and centrally controls the management system</div>
+                </div>
+              </div>
+              <div class="stack">
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Is the 'central function' sub-contracted to an external organization?</legend>
+                  <label class="choice"><input type="radio" name="iso-9001-central-function-subcontracted" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="iso-9001-central-function-subcontracted" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+                <div class="followup stack" data-show-when="Yes" hidden>
+                  <div class="field question">
+                    <label for="iso-9001-central-function-information"><span class="req" aria-hidden="true">*</span> Provide information:</label>
+                    <textarea class="control" id="iso-9001-central-function-information" required></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Do you have a common management system?</legend>
+              <label class="choice"><input type="radio" name="iso-9001-common-management-system" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-9001-common-management-system" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question" data-list="list-iso-9001-common-functions">
+                <label for="iso-9001-common-functions"><span class="req" aria-hidden="true">*</span> Select all that are applicable:</label>
+                <div class="search w-l"><input class="control" type="text" id="iso-9001-common-functions" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                <ul class="chips" aria-label="Selected"></ul>
+              </div>
+            </div>
+            <div class="repeat" data-repeat="Site">
+              <div class="repeat-item">
+                <div class="sub-head"><h4>Site 1</h4></div>
+                <div class="sub-box stack">
+                  <div class="cols">
+                    <div class="stack">
+                      <div class="field" data-list="list-iso-9001-standards">
+                        <label for="iso-9001-certified-standards"><span class="req" aria-hidden="true">*</span> Which, if any, of the following standards is this location certified to?</label>
+                        <span class="hint" id="iso-9001-certified-standards-hint">Select all that apply</span>
+                        <div class="search"><input class="control" type="text" id="iso-9001-certified-standards" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-9001-certified-standards-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        <ul class="chips" aria-label="Selected"></ul>
+                      </div>
+                      <div class="followup stack" data-show-when="Yes" data-question="iso-9001-single-value-stream" hidden>
+                        <div class="field tip-wrap with-info">
+                          <label for="iso-9001-site-details"><span class="req" aria-hidden="true">*</span> Give details of the processes, inputs, and outputs for this location:</label>
+                          <button type="button" class="info" data-tip="iso-9001-site-details-tip" aria-expanded="false" aria-label="More information: Give details of the processes, inputs, and outputs for this location:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                          <textarea class="control" id="iso-9001-site-details" required></textarea>
+                          <div class="tip" id="iso-9001-site-details-tip" role="note" hidden>Outputs and inputs feed from building to building and all additional locations are support to the value stream</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="stack">
+                      <fieldset class="field">
+                        <legend><span class="req" aria-hidden="true">*</span> Is your primary language anything other than English?</legend>
+                        <label class="choice"><input type="radio" name="iso-9001-primary-language" value="No"> <span>No</span></label>
+                        <label class="choice"><input type="radio" name="iso-9001-primary-language" value="Yes"> <span>Yes</span></label>
+                      </fieldset>
+                      <div class="followup stack" data-show-when="Yes" hidden>
+                        <div class="field" data-list="list-languages">
+                          <label for="iso-9001-documentation-languages"><span class="req" aria-hidden="true">*</span> Language(s) of Company Documentation:</label>
+                          <span class="hint" id="iso-9001-documentation-languages-hint">Select all that apply</span>
+                          <div class="search"><input class="control" type="text" id="iso-9001-documentation-languages" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-9001-documentation-languages-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                          <ul class="chips" aria-label="Selected"></ul>
+                        </div>
+                        <fieldset class="field">
+                          <legend><span class="req" aria-hidden="true">*</span> If multiple languages spoken, is a translator needed to conduct an effective audit?</legend>
+                          <label class="choice"><input type="radio" name="iso-9001-translator-needed" value="No"> <span>No</span></label>
+                          <label class="choice"><input type="radio" name="iso-9001-translator-needed" value="Yes"> <span>Yes</span></label>
+                        </fieldset>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="cols">
+                    <div class="stack">
+                      <div class="field" data-address>
+                        <label for="iso-9001-location-address"><span class="req" aria-hidden="true">*</span> Location Address:</label>
+                        <div class="search"><input class="control" type="text" id="iso-9001-location-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                      </div>
+                      <div class="field">
+                        <label for="iso-9001-street"><span class="req" aria-hidden="true">*</span> Street:</label>
+                        <input class="control" type="text" id="iso-9001-street" required>
+                      </div>
+                      <div class="pair">
+                        <div class="field">
+                          <label for="iso-9001-city"><span class="req" aria-hidden="true">*</span> City:</label>
+                          <input class="control" type="text" id="iso-9001-city" required>
+                        </div>
+                        <div class="field">
+                          <label for="iso-9001-province-state"><span class="req" aria-hidden="true">*</span> Province/State:</label>
+                          <input class="control" type="text" id="iso-9001-province-state" required>
+                        </div>
+                      </div>
+                      <div class="pair">
+                        <div class="field">
+                          <label for="iso-9001-postal-code"><span class="req" aria-hidden="true">*</span> Postal Code:</label>
+                          <input class="control" type="text" id="iso-9001-postal-code" required>
+                        </div>
+                        <div class="field">
+                          <label for="iso-9001-country"><span class="req" aria-hidden="true">*</span> Country:</label>
+                          <input class="control" type="text" id="iso-9001-country" required>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="stack">
+                      <div class="placeholder">Map of the selected address (placeholder)</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="add" data-add>+ Add Site</button>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Employees</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="field question">
+                  <label for="iso-9001-total-employee-count"><span class="req" aria-hidden="true">*</span> Total Employee Count:</label>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="iso-9001-total-employee-count" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+              </div>
+              <div class="stack">
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Does a high volume of your staff perform similar or repetitive processes?</legend>
+                  <label class="choice"><input type="radio" name="iso-9001-repetitive-processes" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="iso-9001-repetitive-processes" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+                <div class="followup stack" data-show-when="Yes" hidden>
+                  <div class="field question" data-list="list-iso-9001-functions">
+                    <label for="iso-9001-function-employee-count"><span class="req" aria-hidden="true">*</span> Function and Employee Count</label>
+                    <span class="hint" id="iso-9001-function-employee-count-hint">Select all that apply</span>
+                    <div class="search"><input class="control" type="text" id="iso-9001-function-employee-count" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="iso-9001-function-employee-count-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                    <ul class="chips" aria-label="Selected"></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Scope</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Is design included in your desired scope of certification?</legend>
+              <label class="choice"><input type="radio" name="iso-9001-design-in-scope" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-9001-design-in-scope" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="field">
+              <p class="label"><strong><span class="req" aria-hidden="true">*</span> Tell us about your products</strong></p>
+              <div class="repeat products" data-repeat="Product">
+                <div class="product-row two head"><span>Product Name:</span><span>Materials Used:</span></div>
+                <div class="product-row two repeat-item"><input class="control" type="text" aria-label="Product 1 name"><input class="control" type="text" aria-label="Product 1 materials used"></div>
+                <div class="product-row two repeat-item"><input class="control" type="text" aria-label="Product 2 name"><input class="control" type="text" aria-label="Product 2 materials used"></div>
+                <div class="product-row two repeat-item"><input class="control" type="text" aria-label="Product 3 name"><input class="control" type="text" aria-label="Product 3 materials used"></div>
+                <button type="button" class="add" data-add>+ New Product</button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Integrated</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Do you have an integrated management system?</legend>
+              <label class="choice"><input type="radio" name="iso-9001-integrated-system" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="iso-9001-integrated-system" value="Yes"> <span>Yes</span></label>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="field question" data-list="list-iso-9001-integrated-functions">
+                <label for="iso-9001-integrated-functions"><span class="req" aria-hidden="true">*</span> Select all applicable integrated functions:</label>
+                <div class="search w-l"><input class="control" type="text" id="iso-9001-integrated-functions" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                <ul class="chips" aria-label="Selected"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== SA Quote ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="sa-quote-head" aria-expanded="false" aria-controls="sa-quote-body"><span>SA Quote</span> <span class="badge">Information Needed</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="sa-quote-body" role="region" aria-labelledby="sa-quote-head" hidden>
+        <div class="proto-note inside">
+          <p><span class="visually-hidden">Prototype note: </span>This form applies to the following standards:</p>
+          <ul>
+            <li>Supplier Assurance Audit - Chemical</li>
+            <li>Supplier Assurance Audit - Distribution</li>
+            <li>Supplier Assurance Audit - Food Manufacturing</li>
+            <li>Supplier Assurance Audit - Food Manufacturing Standard</li>
+            <li>Good Manufacturing Practices - Non-Food, High Hygiene</li>
+            <li>Costco Safety &amp; Quality Audit</li>
+            <li>Good Manufacturing Practices - Non-Food Unscored Audit</li>
+            <li>Supplier Assurance Audit - Packaging</li>
+            <li>Supplier Assurance Audit Checklist - Unscored</li>
+            <li>Good Distribution Practices Audit</li>
+            <li>Unscored Good Manufacturing Practices Audit</li>
+            <li>Introductory Costco Food Safety GMP Audit</li>
+          </ul>
+        </div>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="sa-quote-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="sa-quote-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="sa-quote-copy-from">Service to copy from</label>
+            <select class="control" id="sa-quote-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Audit</h3>
+          <div class="block-box">
+            <fieldset class="field question">
+              <legend><span class="req" aria-hidden="true">*</span> Do you require a scored or unscored audit?</legend>
+              <label class="choice"><input type="radio" name="sa-quote-scored-or-unscored-audit" value="Scored"> <span>Scored</span></label>
+              <label class="choice"><input type="radio" name="sa-quote-scored-or-unscored-audit" value="Unscored"> <span>Unscored</span></label>
+            </fieldset>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="pair even">
+                  <div class="field question">
+                    <label for="sa-quote-total-size-of-your-production-area"><span class="req" aria-hidden="true">*</span> Total size of your production area:</label>
+                    <input class="control" type="number" min="0" step="any" id="sa-quote-total-size-of-your-production-area" required>
+                  </div>
+                  <div class="field question">
+                    <label for="sa-quote-size-of-production-area-units"><span class="req" aria-hidden="true">*</span> Size of production area units:</label>
+                    <select class="control" id="sa-quote-size-of-production-area-units" required>
+                      <option>To be provided by business</option>
+                    </select>
+                  </div>
+                </div>
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Do you have onsite storage/warehousing?</legend>
+                  <label class="choice"><input type="radio" name="sa-quote-do-you-have-onsite-storage-warehousing" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="sa-quote-do-you-have-onsite-storage-warehousing" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+                <div class="followup stack" data-show-when="Yes" hidden>
+                  <div class="pair even">
+                    <div class="field question">
+                      <label for="sa-quote-onsite-storage-warehouse-size"><span class="req" aria-hidden="true">*</span> Onsite storage/warehouse size:</label>
+                      <input class="control" type="number" min="0" step="any" id="sa-quote-onsite-storage-warehouse-size" required>
+                    </div>
+                    <div class="field question">
+                      <label for="sa-quote-size-of-storage-warehouse-units"><span class="req" aria-hidden="true">*</span> Size of storage/warehouse units:</label>
+                      <select class="control" id="sa-quote-size-of-storage-warehouse-units" required>
+                        <option>To be provided by business</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="field question tip-wrap with-info">
+                  <label for="sa-quote-employee-count-of-your-largest-shift-2"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                  <button type="button" class="info" data-tip="sa-quote-employee-count-of-your-largest-shift-2-tip" aria-expanded="false" aria-label="More information: Employee count of your largest shift:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-employee-count-of-your-largest-shift-2" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="sa-quote-employee-count-of-your-largest-shift-2-tip" role="note" hidden>Number of employees – as full-time equivalent employees per main/largest shift including seasonal workers.</div>
+                </div>
+                <div class="field question">
+                  <label for="sa-quote-how-many-haccp-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP Plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-how-many-haccp-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="sa-quote-how-many-haccp-studies-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP Studies do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-how-many-haccp-studies-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="sa-quote-how-many-food-safety-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many Food Safety Plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-how-many-food-safety-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question tip-wrap">
+              <legend><span class="req" aria-hidden="true">*</span> Are there additional locations which will be included as part of the audit/certification? <button type="button" class="info" data-tip="sa-quote-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" aria-expanded="false" aria-label="More information: Are there additional locations which will be included as part of the audit/certification?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button></legend>
+              <label class="choice"><input type="radio" name="sa-quote-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="sa-quote-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="Yes"> <span>Yes</span></label>
+              <div class="tip" id="sa-quote-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" role="note" hidden>This includes any offsite processing or warehouse locations owned and managed by the company or sites where animals are kept or handled.</div>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="repeat" data-repeat="Additional Location">
+                <div class="repeat-item">
+                  <div class="sub-head"><h4>Additional Location 1</h4></div>
+                  <div class="sub-box stack">
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field">
+                          <label for="sa-quote-facility-name"><span class="req" aria-hidden="true">*</span> Facility Name:</label>
+                          <input class="control" type="text" id="sa-quote-facility-name" required>
+                        </div>
+                        <fieldset class="field">
+                          <legend><span class="req" aria-hidden="true">*</span> Location Type:</legend>
+                          <label class="choice"><input type="radio" name="sa-quote-location-type" value="Warehouse"> <span>Warehouse</span></label>
+                          <label class="choice"><input type="radio" name="sa-quote-location-type" value="Processing"> <span>Processing</span></label>
+                          <label class="choice"><input type="radio" name="sa-quote-location-type" value="Animal location"> <span>Animal location</span></label>
+                        </fieldset>
+                        <div class="field" data-address>
+                          <label for="sa-quote-facility-address"><span class="req" aria-hidden="true">*</span> Facility Address:</label>
+                          <div class="search"><input class="control" type="text" id="sa-quote-facility-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <label for="sa-quote-street"><span class="req" aria-hidden="true">*</span> Street:</label>
+                          <input class="control" type="text" id="sa-quote-street" required>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="sa-quote-city"><span class="req" aria-hidden="true">*</span> City:</label>
+                            <input class="control" type="text" id="sa-quote-city" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-province-state"><span class="req" aria-hidden="true">*</span> Province/State:</label>
+                            <input class="control" type="text" id="sa-quote-province-state" required>
+                          </div>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="sa-quote-postal-code"><span class="req" aria-hidden="true">*</span> Postal Code:</label>
+                            <input class="control" type="text" id="sa-quote-postal-code" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-country"><span class="req" aria-hidden="true">*</span> Country:</label>
+                            <input class="control" type="text" id="sa-quote-country" required>
+                          </div>
+                        </div>
+                        <div class="placeholder">Map of the selected address (placeholder)</div>
+                      </div>
+                      <div class="stack">
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="sa-quote-distance-from-main-facility"><span class="req" aria-hidden="true">*</span> Distance from main facility:</label>
+                            <input class="control" type="number" min="0" step="any" id="sa-quote-distance-from-main-facility" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-distance-units"><span class="req" aria-hidden="true">*</span> Distance units:</label>
+                            <select class="control" id="sa-quote-distance-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="sa-quote-location-size"><span class="req" aria-hidden="true">*</span> Location size:</label>
+                            <input class="control" type="number" min="0" step="any" id="sa-quote-location-size" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-location-size-units"><span class="req" aria-hidden="true">*</span> Location size units:</label>
+                            <select class="control" id="sa-quote-location-size-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="field">
+                          <label for="sa-quote-employee-count-of-your-largest-shift"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-employee-count-of-your-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="add" data-add>+ Add Additional Location</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== SA Quote NSFGMP ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="sa-quote-nsfgmp-head" aria-expanded="false" aria-controls="sa-quote-nsfgmp-body"><span>SA Quote NSFGMP</span> <span class="badge">Information Needed</span> <span class="proto-note"><span class="visually-hidden">Prototype note: </span>Needs Review</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="sa-quote-nsfgmp-body" role="region" aria-labelledby="sa-quote-nsfgmp-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="sa-quote-nsfgmp-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="sa-quote-nsfgmp-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="sa-quote-nsfgmp-copy-from">Service to copy from</label>
+            <select class="control" id="sa-quote-nsfgmp-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Products</h3>
+          <div class="block-box">
+            <div class="field question" id="sa-quote-nsfgmp-companies-field" data-list="list-sa-quote-nsfgmp-companies">
+              <label for="sa-quote-nsfgmp-companies"><span class="req" aria-hidden="true">*</span> Which of the following companies do you provide products to?</label>
+              <span class="hint" id="sa-quote-nsfgmp-companies-hint">Select all that apply</span>
+              <div class="search w-m"><input class="control" type="text" id="sa-quote-nsfgmp-companies" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-describedby="sa-quote-nsfgmp-companies-hint" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+              <ul class="chips" aria-label="Selected"></ul>
+            </div>
+            <div class="followup stack" data-show-when="2+" hidden>
+              <fieldset class="field question">
+                <legend><span class="req" aria-hidden="true">*</span> Are the products you provide to these companies the same?</legend>
+                <label class="choice"><input type="radio" name="sa-quote-nsfgmp-same-products" value="No"> <span>No</span></label>
+                <label class="choice"><input type="radio" name="sa-quote-nsfgmp-same-products" value="Yes"> <span>Yes</span></label>
+              </fieldset>
+              <div class="followup stack" data-show-when="No" hidden>
+                <p class="proto-note inside"><span class="visually-hidden">Prototype note: </span>Both versions of "Supplied To" are shown for comparison only. One will be removed.</p>
+                <div class="field">
+                  <p class="label"><strong><span class="req" aria-hidden="true">*</span> Tell us about your products</strong></p>
+                  <div class="repeat products" data-repeat="Product">
+                    <div class="product-row three head"><span>Product Name:</span><span>Supplied To:</span><span>Supplied To:</span></div>
+                    <div class="product-row three repeat-item"><input class="control" type="text" aria-label="Product 1 name"><div data-list="list-sa-quote-nsfgmp-companies" data-choices-from="sa-quote-nsfgmp-companies-field"><div class="search"><input class="control" type="text" id="sa-quote-nsfgmp-supplied-to-1" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-label="Product 1 supplied to" autocomplete="off"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div><ul class="chips" aria-label="Selected"></ul></div><div class="row-choices" role="group" aria-label="Product 1 supplied to" data-choices></div></div>
+                    <div class="product-row three repeat-item"><input class="control" type="text" aria-label="Product 2 name"><div data-list="list-sa-quote-nsfgmp-companies" data-choices-from="sa-quote-nsfgmp-companies-field"><div class="search"><input class="control" type="text" id="sa-quote-nsfgmp-supplied-to-2" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-label="Product 2 supplied to" autocomplete="off"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div><ul class="chips" aria-label="Selected"></ul></div><div class="row-choices" role="group" aria-label="Product 2 supplied to" data-choices></div></div>
+                    <div class="product-row three repeat-item"><input class="control" type="text" aria-label="Product 3 name"><div data-list="list-sa-quote-nsfgmp-companies" data-choices-from="sa-quote-nsfgmp-companies-field"><div class="search"><input class="control" type="text" id="sa-quote-nsfgmp-supplied-to-3" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-label="Product 3 supplied to" autocomplete="off"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div><ul class="chips" aria-label="Selected"></ul></div><div class="row-choices" role="group" aria-label="Product 3 supplied to" data-choices></div></div>
+                    <button type="button" class="add" data-add>+ New Product</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== SA Quote HACCP ===== -->
+    <section class="accordion">
+      <h2><button type="button" class="accordion-head" id="sa-quote-haccp-head" aria-expanded="false" aria-controls="sa-quote-haccp-body"><span>SA Quote HACCP</span> <span class="badge">Information Needed</span><svg class="icon chev" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg></button></h2>
+      <div class="accordion-body" id="sa-quote-haccp-body" role="region" aria-labelledby="sa-quote-haccp-head" hidden>
+        <div class="copy-data">
+          <button type="button" class="btn" data-copy aria-expanded="false" aria-controls="sa-quote-haccp-copy"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg>Copy Data from Another Service</button>
+          <div class="copy-panel" id="sa-quote-haccp-copy" hidden>
+            <p class="note copy-empty">There are no completed service accordions to copy from. Please fill out at least one form to copy.</p>
+            <label class="visually-hidden" for="sa-quote-haccp-copy-from">Service to copy from</label>
+            <select class="control" id="sa-quote-haccp-copy-from" hidden><option value="">Select a Service to Copy From...</option></select>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+        <section class="block">
+          <h3>Activities</h3>
+          <div class="block-box">
+            <div class="field question">
+              <label for="sa-quote-haccp-what-best-describes-your-operations"><span class="req" aria-hidden="true">*</span> What best describes your operations?</label>
+              <select class="control w-m" id="sa-quote-haccp-what-best-describes-your-operations" required>
+                <option>Please select...</option>
+                <option>Food Manufacturing</option>
+                <option>Storage &amp; Distribution</option>
+                <option>Packaging</option>
+                <option>Dietary Supplements</option>
+              </select>
+            </div>
+            <div class="field question">
+              <label for="sa-quote-haccp-how-long-haccp-program"><span class="req" aria-hidden="true">*</span> How long have you had a HACCP program established? (in years)</label>
+              <input class="control w-s" type="number" min="0" step="any" id="sa-quote-haccp-how-long-haccp-program" required>
+            </div>
+          </div>
+        </section>
+        <section class="block">
+          <h3>Sites</h3>
+          <div class="block-box">
+            <div class="cols">
+              <div class="stack">
+                <div class="pair even">
+                  <div class="field question">
+                    <label for="sa-quote-haccp-total-size-of-your-production-area"><span class="req" aria-hidden="true">*</span> Total size of your production area:</label>
+                    <input class="control" type="number" min="0" step="any" id="sa-quote-haccp-total-size-of-your-production-area" required>
+                  </div>
+                  <div class="field question">
+                    <label for="sa-quote-haccp-size-of-production-area-units"><span class="req" aria-hidden="true">*</span> Size of production area units:</label>
+                    <select class="control" id="sa-quote-haccp-size-of-production-area-units" required>
+                      <option>To be provided by business</option>
+                    </select>
+                  </div>
+                </div>
+                <fieldset class="field question">
+                  <legend><span class="req" aria-hidden="true">*</span> Do you have onsite storage/warehousing?</legend>
+                  <label class="choice"><input type="radio" name="sa-quote-haccp-do-you-have-onsite-storage-warehousing" value="No"> <span>No</span></label>
+                  <label class="choice"><input type="radio" name="sa-quote-haccp-do-you-have-onsite-storage-warehousing" value="Yes"> <span>Yes</span></label>
+                </fieldset>
+                <div class="followup stack" data-show-when="Yes" hidden>
+                  <div class="pair even">
+                    <div class="field question">
+                      <label for="sa-quote-haccp-onsite-storage-warehouse-size"><span class="req" aria-hidden="true">*</span> Onsite storage/warehouse size:</label>
+                      <input class="control" type="number" min="0" step="any" id="sa-quote-haccp-onsite-storage-warehouse-size" required>
+                    </div>
+                    <div class="field question">
+                      <label for="sa-quote-haccp-size-of-storage-warehouse-units"><span class="req" aria-hidden="true">*</span> Size of storage/warehouse units:</label>
+                      <select class="control" id="sa-quote-haccp-size-of-storage-warehouse-units" required>
+                        <option>To be provided by business</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="field question tip-wrap with-info">
+                  <label for="sa-quote-haccp-employee-count-of-your-largest-shift-2"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                  <button type="button" class="info" data-tip="sa-quote-haccp-employee-count-of-your-largest-shift-2-tip" aria-expanded="false" aria-label="More information: Employee count of your largest shift:"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button>
+                  <div class="stepper" data-min="1"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-haccp-employee-count-of-your-largest-shift-2" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                  <div class="tip" id="sa-quote-haccp-employee-count-of-your-largest-shift-2-tip" role="note" hidden>Number of employees – as full-time equivalent employees per main/largest shift including seasonal workers.</div>
+                </div>
+                <div class="field question">
+                  <label for="sa-quote-haccp-how-many-haccp-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP Plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-haccp-how-many-haccp-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="sa-quote-haccp-how-many-haccp-studies-do-you-have"><span class="req" aria-hidden="true">*</span> How many HACCP Studies do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-haccp-how-many-haccp-studies-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+                <div class="field question">
+                  <label for="sa-quote-haccp-how-many-food-safety-plans-do-you-have"><span class="req" aria-hidden="true">*</span> How many Food Safety Plans do you have?</label>
+                  <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-haccp-how-many-food-safety-plans-do-you-have" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                </div>
+              </div>
+            </div>
+            <fieldset class="field question tip-wrap">
+              <legend><span class="req" aria-hidden="true">*</span> Are there additional locations which will be included as part of the audit/certification? <button type="button" class="info" data-tip="sa-quote-haccp-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" aria-expanded="false" aria-label="More information: Are there additional locations which will be included as part of the audit/certification?"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></svg></button></legend>
+              <label class="choice"><input type="radio" name="sa-quote-haccp-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="No"> <span>No</span></label>
+              <label class="choice"><input type="radio" name="sa-quote-haccp-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification" value="Yes"> <span>Yes</span></label>
+              <div class="tip" id="sa-quote-haccp-are-there-additional-locations-which-will-be-included-as-part-of-the-audit-certification-tip" role="note" hidden>This includes any offsite processing or warehouse locations owned and managed by the company or sites where animals are kept or handled.</div>
+            </fieldset>
+            <div class="followup stack" data-show-when="Yes" hidden>
+              <div class="repeat" data-repeat="Additional Location">
+                <div class="repeat-item">
+                  <div class="sub-head"><h4>Additional Location 1</h4></div>
+                  <div class="sub-box stack">
+                    <div class="cols">
+                      <div class="stack">
+                        <div class="field">
+                          <label for="sa-quote-haccp-facility-name"><span class="req" aria-hidden="true">*</span> Facility Name:</label>
+                          <input class="control" type="text" id="sa-quote-haccp-facility-name" required>
+                        </div>
+                        <fieldset class="field">
+                          <legend><span class="req" aria-hidden="true">*</span> Location Type:</legend>
+                          <label class="choice"><input type="radio" name="sa-quote-haccp-location-type" value="Warehouse"> <span>Warehouse</span></label>
+                          <label class="choice"><input type="radio" name="sa-quote-haccp-location-type" value="Processing"> <span>Processing</span></label>
+                          <label class="choice"><input type="radio" name="sa-quote-haccp-location-type" value="Animal location"> <span>Animal location</span></label>
+                        </fieldset>
+                        <div class="field" data-address>
+                          <label for="sa-quote-haccp-facility-address"><span class="req" aria-hidden="true">*</span> Facility Address:</label>
+                          <div class="search"><input class="control" type="text" id="sa-quote-haccp-facility-address" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" required><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 6 6"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <label for="sa-quote-haccp-street"><span class="req" aria-hidden="true">*</span> Street:</label>
+                          <input class="control" type="text" id="sa-quote-haccp-street" required>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="sa-quote-haccp-city"><span class="req" aria-hidden="true">*</span> City:</label>
+                            <input class="control" type="text" id="sa-quote-haccp-city" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-haccp-province-state"><span class="req" aria-hidden="true">*</span> Province/State:</label>
+                            <input class="control" type="text" id="sa-quote-haccp-province-state" required>
+                          </div>
+                        </div>
+                        <div class="pair">
+                          <div class="field">
+                            <label for="sa-quote-haccp-postal-code"><span class="req" aria-hidden="true">*</span> Postal Code:</label>
+                            <input class="control" type="text" id="sa-quote-haccp-postal-code" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-haccp-country"><span class="req" aria-hidden="true">*</span> Country:</label>
+                            <input class="control" type="text" id="sa-quote-haccp-country" required>
+                          </div>
+                        </div>
+                        <div class="placeholder">Map of the selected address (placeholder)</div>
+                      </div>
+                      <div class="stack">
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="sa-quote-haccp-distance-from-main-facility"><span class="req" aria-hidden="true">*</span> Distance from main facility:</label>
+                            <input class="control" type="number" min="0" step="any" id="sa-quote-haccp-distance-from-main-facility" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-haccp-distance-units"><span class="req" aria-hidden="true">*</span> Distance units:</label>
+                            <select class="control" id="sa-quote-haccp-distance-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="pair even">
+                          <div class="field">
+                            <label for="sa-quote-haccp-location-size"><span class="req" aria-hidden="true">*</span> Location size:</label>
+                            <input class="control" type="number" min="0" step="any" id="sa-quote-haccp-location-size" required>
+                          </div>
+                          <div class="field">
+                            <label for="sa-quote-haccp-location-size-units"><span class="req" aria-hidden="true">*</span> Location size units:</label>
+                            <select class="control" id="sa-quote-haccp-location-size-units" required>
+                              <option>To be provided by business</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="field">
+                          <label for="sa-quote-haccp-employee-count-of-your-largest-shift"><span class="req" aria-hidden="true">*</span> Employee count of your largest shift:</label>
+                          <div class="stepper" data-min="0"><button type="button" data-step="-1" aria-label="Decrease"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><input type="text" inputmode="numeric" id="sa-quote-haccp-employee-count-of-your-largest-shift" required><button type="button" data-step="1" aria-label="Increase"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="add" data-add>+ Add Additional Location</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <div class="proto-note below">
+      <p><span class="visually-hidden">Prototype note: </span>The following are excluded from this mockup:</p>
+      <ul>
+        <li>IFS ESG Compliance</li>
+        <li>Proposition 12</li>
+        <li>SA Quote 2</li>
+        <li>SA Specifiers</li>
+      </ul>
+      <p>See Food Production Quote Intake Form sheet.</p>
+    </div>
   <div class="form-actions">
     <button type="button" class="btn large" data-toast="The previous step (Services)">Previous</button>
     <button type="button" class="btn primary large" data-toast="The page after Submit">Submit</button>
@@ -2746,6 +3639,61 @@
     <option value="I-e: Packaging Print Process"></option>
     <option value="I-f: Packaging Other"></option>
     <option value="K: Bio-Chemical"></option>
+  </datalist>
+  <datalist id="list-iso-22000-location-sub-sub-categories">
+    <option value="To be provided by business"></option>
+  </datalist>
+  <datalist id="list-iso-9001-standards">
+    <option value="ISO 9001"></option>
+    <option value="ISO 14001"></option>
+    <option value="ISO 45001"></option>
+    <option value="RC14001"></option>
+    <option value="RCMS"></option>
+    <option value="R2 (Recycling and Reuse)"></option>
+    <option value="RIOS (Recycling Industry Operating Standard)"></option>
+    <option value="ISO 13485"></option>
+    <option value="IATF 16949"></option>
+    <option value="ISO/IEC 20000-1"></option>
+    <option value="ISO/IEC 27001"></option>
+    <option value="AS9100"></option>
+    <option value="AS9110"></option>
+    <option value="AS9120"></option>
+    <option value="ISO 22000"></option>
+    <option value="FSSC 22000"></option>
+    <option value="AC0056"></option>
+    <option value="Other"></option>
+    <option value="None"></option>
+  </datalist>
+  <datalist id="list-iso-9001-common-functions">
+    <option value="Strategic Planning, Policy Making"></option>
+    <option value="Contract Review - where local acceptance of orders is permitted"></option>
+    <option value="Approval of suppliers"></option>
+    <option value="Evaluation of training needs (activity may have local aspects)"></option>
+    <option value="Quality Management System documentation (Level 1 and Level 2)"></option>
+    <option value="Management Review"></option>
+    <option value="Evaluation of Corrective Actions"></option>
+    <option value="Internal Audit Planning and evaluation of the results"></option>
+    <option value="Quality Planning and Continuous improvement activities (activity may have local aspects)"></option>
+    <option value="Design activities"></option>
+  </datalist>
+  <datalist id="list-iso-9001-integrated-functions">
+    <option value="Documentation set, including work instructions"></option>
+    <option value="Management Reviews that consider the overall business strategy and plan"></option>
+    <option value="Internal Audits"></option>
+    <option value="Policies and Objectives"></option>
+    <option value="Management Systems' Processes"></option>
+    <option value="Continuous Improvement Mechanisms, including Corrective and Preventative Action, Measurement, etc."></option>
+    <option value="Management Support and Responsibilities"></option>
+  </datalist>
+  <datalist id="list-iso-9001-functions">
+    <option value="To be provided by business"></option>
+  </datalist>
+  <datalist id="list-sa-quote-nsfgmp-companies">
+    <option value="IMC"></option>
+    <option value="Olive Garden"></option>
+    <option value="Kraft Heinz Brazil"></option>
+    <option value="Jundia"></option>
+    <option value="Bobs"></option>
   </datalist>
   <datalist id="list-languages">
     <option value="Abkhazian"></option>
