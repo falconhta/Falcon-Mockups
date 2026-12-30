@@ -2,7 +2,7 @@
    Plain script (no modules) so the pages work when opened straight from a folder.
    Pages describe what they need in the HTML; nothing here is specific to one accordion:
      data-show-when="Yes"      follow-up, shown when the question just before it has this answer ("|" = or;
-                              "2+" = at least two answers picked)
+                              "2+" = at least two answers picked, or a counter at 2 or more)
      data-question="id"       with data-show-when: use the question with that id instead of the one just before
      data-list="list-id"       multi-select search box, options come from the <datalist> with that id
      data-choices-from="id"    with data-list: only offer the answers picked in the multi-select question with that id
@@ -56,7 +56,9 @@
       const answers = q ? answersOf(q) : [];
       const atLeast = /^(\d+)\+$/.exec(f.dataset.showWhen);
       const wanted = f.dataset.showWhen.split('|');
-      f.hidden = atLeast ? answers.length < +atLeast[1] : !answers.some(a => wanted.includes(a));
+      const counter = q && $('.stepper input', q);
+      const count = counter ? +counter.value : answers.length;
+      f.hidden = atLeast ? count < +atLeast[1] : !answers.some(a => wanted.includes(a));
     });
   }
 
